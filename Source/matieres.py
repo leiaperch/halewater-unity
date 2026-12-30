@@ -1,0 +1,101 @@
+"""Recettes des matieres, lues par Unity (Matieres.cs) et par la cuisson : cible = couleur moyenne reelle, deux bouts de la nuance d'une piece."""
+import json, os
+import numpy as np
+from PIL import Image
+T = os.path.join(os.path.dirname(os.path.abspath(__file__)), '../Assets/_Project/Art/Textures/')
+M = [ # nom, photo, cible a, cible b, reglages
+ ('chene', 'bois_plein', (.085, .058, .038), (.15, .108, .073), dict(gris=.25, contraste=1.25, relief=1.5, rug=1.05, eau=.18, crue=.8, macro=.35)),
+ ('bois gris', 'bois_plein', (.13, .105, .08), (.22, .185, .145), dict(gris=.3, contraste=1.2, relief=1.4, eau=.3, macro=.3)),
+ ('volige', 'bois_plein', (.09, .065, .045), (.12, .09, .062), dict(gris=.3, eau=0, macro=.3)),
+ ('porte', 'weathered_planks', (.105, .062, .036), (.15, .092, .055), dict(gris=.2, contraste=1.15, relief=1.2, rug=.8, eau=.12, crue=.9, macro=.3)),
+ ('volet', 'weathered_planks', (.075, .1, .085), (.13, .07, .05), dict(gris=.7, contraste=1.1, relief=1.2, rug=.9, eau=.15, macro=.4)),
+ ('enduit blanc', 'platre', (.47, .42, .33), (.54, .49, .40), dict(gris=.2, contraste=1.1, relief=1.3, rug=1.05, eau=0, crue=.7, macro=.6)),
+ ('enduit', 'chaux', (.50, .42, .30), (.58, .53, .43), dict(gris=.1, contraste=.6, relief=1.3, rug=1.1, eau=.12, crue=1, macro=.6)),
+ ('mortier', 'chaux', (.27, .235, .185), (.27, .235, .185), dict(gris=.3, relief=1.3, rug=1.1, eau=.15, crue=.9, macro=.5)),
+ ('moellon', 'calcaire', (.225, .198, .158), (.305, .265, .208), dict(gris=.45, contraste=1.5, relief=1.3, eau=.2, crue=.9, mousse=.6, macro=.4)),
+ ('pierre claire', 'calcaire', (.36, .32, .255), (.47, .42, .335), dict(gris=.6, contraste=1.3, relief=1.1, eau=.15, crue=.8, mousse=.4, macro=.45)),
+ ('dalle', 'calcaire', (.22, .205, .18), (.28, .26, .225), dict(gris=.5, contraste=1.5, relief=1.1, eau=.55, macro=.3)),
+ ('pave', 'dark_rock_02', (.105, .098, .092), (.235, .212, .185), dict(gris=.55, contraste=1.0, relief=.8, rug=.9, eau=.62, mousse=.25, macro=.35)),
+ ('joint', 'brown_mud_02', (.075, .058, .042), (.12, .096, .07), dict(gris=.2, relief=1.2, eau=.6, macro=.4)),
+ ('terre', 'gravel_ground_01', (.12, .10, .065), (.12, .10, .065), dict(gris=.1, eau=.35, macro=.6)),
+ ('tuile', 'chaux', (.17, .072, .043), (.31, .15, .092), dict(gris=.8, contraste=1.3, relief=1.4, rug=1, eau=.32, mousse=.9, macro=.35)),
+ ('brique', 'chaux', (.20, .085, .055), (.34, .165, .105), dict(gris=.8, contraste=1.3, relief=1.4, eau=.12, mousse=.3, macro=.5)),
+ ('fer', 'rusty_metal_04', (.05, .045, .042), (.075, .058, .047), dict(gris=.65, contraste=.9, relief=.7, rug=.8, metal=.35, eau=.15, macro=.2)),
+ ('cuivre', 'rusty_metal_04', (.16, .30, .245), (.19, .33, .27), dict(gris=.75, contraste=.8, relief=.5, rug=.85, metal=.1, eau=.25, macro=.6)),
+ ('couverture laine', 'laine', (.17, .062, .038), (.21, .08, .048), dict(gris=.9, contraste=1.5, relief=1.1, rug=1.15, eau=0, macro=.3, lisere=.7)),
+ ('couverture grise', 'couverture', (.17, .16, .145), (.25, .235, .21), dict(gris=.75, contraste=.8, relief=1., rug=1.1, eau=0, macro=.4, lisere=.5)),
+ ('bronze', 'rusty_metal_04', (.23, .155, .075), (.12, .25, .20), dict(gris=.7, contraste=.7, relief=.45, rug=.62, metal=.6, eau=.2, macro=.95)),
+ ('pierre thermes', 'calcaire', (.36, .31, .235), (.47, .41, .32), dict(gris=.55, contraste=1.4, relief=1.2, rug=.8, eau=.3, crue=.6, macro=.55)),
+ ('dalle thermes', 'calcaire', (.27, .24, .19), (.38, .335, .26), dict(gris=.5, contraste=1.5, relief=0.9, rug=.55, eau=.7, macro=.5)),
+ ('tesselle claire', 'platre', (.44, .39, .30), (.55, .49, .38), dict(gris=.6, contraste=.8, relief=.5, rug=.5, eau=.5, macro=.4)),
+ ('tesselle bleue', 'platre', (.025, .085, .10), (.05, .16, .17), dict(gris=.8, contraste=.8, relief=.5, rug=.42, eau=.5, macro=.4)),
+ ('tesselle brique', 'platre', (.25, .085, .045), (.33, .13, .07), dict(gris=.8, contraste=.8, relief=.5, rug=.5, eau=.5, macro=.4)),
+ ('laiton soleil', 'rusty_metal_04', (.62, .40, .16), (.70, .46, .20), dict(gris=.6, contraste=.5, relief=.4, rug=.55, metal=.45, eau=0, macro=.2)),
+ ('laiton', 'rusty_metal_04', (.42, .27, .11), (.42, .27, .11), dict(gris=.6, contraste=.5, relief=.4, rug=.6, metal=1, eau=0, macro=.2)),
+ ('bois proche', 'gravel_ground_01', (.06, .062, .032), (.10, .075, .035), dict(gris=.3, eau=0, macro=.9, rug=1.2)),
+ ('bois loin', 'gravel_ground_01', (.055, .06, .036), (.055, .06, .036), dict(gris=.3, eau=0, macro=.9, rug=1.2)),
+ ('buche', 'bois_fendu', (.25, .17, .10), (.40, .29, .18), dict(gris=.1, contraste=1.05, relief=1.1, eau=.08, macro=.2)),
+ ('buche bout', 'bois_bout', (.27, .19, .115), (.42, .315, .20), dict(gris=.1, contraste=1.05, relief=1.1, eau=.06, macro=.15)),
+ ('ecorce', 'ecorce', (.075, .058, .042), (.12, .098, .075), dict(gris=.3, relief=1.2, eau=.2)),
+ ('feuille', 'lin', (.032, .062, .018), (.085, .115, .032), dict(gris=.8, contraste=.4, relief=.3, rug=.62, lisere=1.2, eau=.2, macro=.2, vent=.006, face=0, grain=0.35, fil=0.6, maille=1)),
+ ('fleur', 'lin', (.55, .16, .11), (.62, .42, .36), dict(gris=.9, contraste=.4, relief=.3, lisere=1, eau=0, macro=0, vent=.006, face=0)),
+ ('jute', 'jute', (.25, .19, .115), (.25, .19, .115), dict(relief=1.2, eau=.1)),
+ ('toile claire', 'lin', (.43, .375, .285), (.47, .41, .315), dict(gris=.2, relief=1.3, lisere=1.4, eau=.12, macro=.12, face=0)),
+ ('toile rouge', 'lin', (.27, .065, .045), (.27, .065, .045), dict(gris=.6, relief=1.3, lisere=1.2, eau=.12, macro=.5, face=0)),
+ ('toile bleue', 'lin', (.075, .12, .175), (.075, .12, .175), dict(gris=.6, relief=1.3, lisere=1.2, eau=.12, macro=.5, face=0)),
+ ('toile rayee', 'lin', (.24, .062, .042), (.46, .40, .31), dict(gris=.6, relief=1.3, lisere=1.3, eau=.12, macro=.5, face=0)),
+ ('toile guede', 'lin', (.085, .112, .135), (.115, .145, .165), dict(gris=.6, relief=1.3, lisere=1.2, eau=.12, macro=.6, face=0)),
+ ('osier', 'paille', (.17, .10, .045), (.27, .17, .08), dict(gris=.3, relief=.6, rug=.9, eau=.1, grain=0.4, fil=0.6)),
+ ('navet', 'platre', (.55, .50, .38), (.23, .085, .125), dict(gris=.7, contraste=.5, relief=.4, rug=.55, eau=.1, macro=.2, grain=0.26, fil=0.75, maille=1.4)),
+ ('oignon', 'platre', (.36, .155, .048), (.47, .26, .10), dict(gris=.8, contraste=.7, relief=.4, rug=.42, eau=.05, macro=.3, grain=0.45, fil=0.92, maille=1)),
+ ('croute', 'platre', (.33, .215, .095), (.46, .34, .18), dict(gris=.6, contraste=1.1, relief=.9, rug=.75, eau=0, macro=.6, grain=0.3, fil=0, maille=3)),
+ ('peau poireau', 'platre', (.62, .60, .44), (.27, .36, .13), dict(gris=.7, contraste=.6, relief=.4, rug=.5, eau=0, macro=.1, grain=.6, fil=.95)),
+ ('pate', 'platre', (.70, .58, .34), (.62, .47, .24), dict(gris=.7, contraste=.7, relief=.7, rug=.6, eau=0, macro=.2, grain=.4)),
+ ('pierre fontaine', 'calcaire', (.33, .29, .22), (.47, .42, .33), dict(gris=.55, contraste=1.35, relief=1.4, rug=.8, eau=.3, mousse=.7, macro=.5, grain=.22, maille=4)),
+ ('fane', 'lin', (.06, .115, .03), (.14, .20, .055), dict(gris=.8, contraste=.4, relief=.3, rug=.6, lisere=1.2, eau=.1, macro=.2, face=0, grain=.3, fil=.7)),
+ ('concretion', 'platre', (.40, .345, .25), (.54, .485, .375), dict(gris=.6, contraste=.8, relief=.9, rug=.55, eau=.5, macro=.5, grain=0.16, fil=0.3, maille=4)),
+ ('chou', 'lin', (.14, .23, .085), (.24, .33, .15), dict(gris=.8, contraste=.6, relief=.8, rug=.6, eau=.1, grain=0.32, fil=0.6, maille=1.4)),
+ ('racine', 'chaux', (.36, .17, .055), (.42, .25, .10), dict(gris=.8, contraste=.8, relief=.8, rug=.8, eau=.1, grain=0.3, fil=-0.85, maille=2.6)),
+ ('pomme', 'chaux', (.33, .055, .035), (.36, .24, .06), dict(gris=.8, contraste=.35, relief=.25, rug=.35, eau=0, grain=0.34, fil=0.7, maille=1.4)),
+ ('paille', 'paille', (.42, .32, .15), (.48, .38, .20), dict(gris=.1, relief=.5, eau=.15, face=0)),
+ # Interieurs : suie lue dans le bleu des sommets
+ ('chene suie', 'bois_plein', (.075, .05, .032), (.125, .088, .058), dict(gris=.45, contraste=.85, relief=1.5, rug=1, eau=0, crue=.6, macro=.3, suie=1)),
+ ('volige suie', 'bois_plein', (.095, .066, .043), (.15, .108, .072), dict(gris=.45, contraste=.85, relief=1.3, eau=0, macro=.35, suie=1)),
+ ('enduit suie', 'platre', (.36, .31, .235), (.43, .38, .30), dict(gris=.2, contraste=1.1, relief=1.3, rug=1.05, eau=0, crue=.8, macro=.6, suie=.95)),
+ ('mortier suie', 'platre', (.20, .17, .13), (.20, .17, .13), dict(gris=.3, contraste=.5, relief=.7, rug=1.1, eau=.05, crue=.7, macro=.5, suie=1)),
+ ('moellon suie', 'calcaire', (.19, .165, .13), (.27, .235, .185), dict(gris=.45, contraste=1.6, relief=1.4, eau=.1, crue=.8, macro=.4, suie=.9)),
+ ('dalle suie', 'calcaire', (.17, .155, .13), (.25, .225, .19), dict(gris=.5, contraste=1.5, relief=1.1, rug=.85, eau=.4, macro=.45, suie=.7)),
+ ('brique suie', 'dark_rock_02', (.17, .082, .055), (.27, .145, .098), dict(gris=.9, contraste=.75, relief=.8, rug=1.05, eau=0, macro=.5, suie=1)),
+ ('toile suie', 'lin', (.21, .18, .135), (.21, .18, .135), dict(gris=.3, relief=1.4, eau=0, macro=.6, suie=.6, face=0)),
+ ('sol forge', 'burned_ground_01', (.066, .053, .041), (.066, .053, .041), dict(gris=.3, relief=1.3, eau=.3, macro=.6)),
+ ('etabli', 'bois_plein', (.10, .067, .04), (.17, .118, .072), dict(gris=.45, contraste=.85, relief=1.4, rug=.8, eau=0, macro=.4)),
+ ('encre', 'lin', (.022, .017, .013), (.035, .026, .02), dict(gris=.8, relief=.4, rug=1, eau=0)),
+ ('papier', 'lin', (.50, .42, .29), (.58, .50, .36), dict(gris=.5, contraste=.45, relief=.35, rug=1.05, eau=0, macro=.45)),
+ ('pain', 'brown_mud_02', (.33, .17, .065), (.46, .27, .12), dict(gris=.5, contraste=.8, relief=.8, rug=1, eau=0, macro=.6, grain=0.26, fil=0, maille=3)),
+ ('epicea', 'bois_plein', (.36, .22, .10), (.42, .27, .13), dict(gris=.7, contraste=.35, relief=.3, rug=.55, eau=0)),
+ ('verni', 'bois_plein', (.105, .054, .028), (.155, .084, .046), dict(gris=.45, contraste=.85, relief=.55, rug=.5, eau=0)),
+ ('sauge', 'lin', (.085, .115, .06), (.16, .19, .105), dict(gris=.8, contraste=.4, relief=.3, rug=.62, lisere=1.2, eau=.2, macro=.2, vent=.006, face=0)),
+ ('herbe seche', 'lin', (.15, .125, .05), (.27, .21, .09), dict(gris=.8, contraste=.4, relief=.3, rug=.62, lisere=1.2, eau=.2, macro=.2, vent=.006, face=0)),
+ ('lavande', 'lin', (.12, .085, .20), (.22, .165, .32), dict(gris=.8, contraste=.4, relief=.3, rug=.62, lisere=1.2, eau=.2, macro=.2, vent=.006, face=0)),
+ ('cuivre poli', 'rusty_metal_04', (.46, .235, .145), (.60, .33, .215), dict(gris=.92, contraste=.4, relief=.3, rug=.42, metal=.92, franc=1, eau=0, macro=.35)),
+ ('suie', 'chaux', (.02, .018, .017), (.02, .018, .017), dict(gris=.9, contraste=.7, relief=1.2, rug=1.2, eau=0, face=0)),
+ ('charbon', 'dark_rock_02', (.012, .0115, .0115), (.03, .028, .027), dict(gris=.8, relief=1.1, rug=.72, eau=0, macro=.2)),
+ ('cendre', 'burned_ground_01', (.15, .137, .125), (.15, .137, .125), dict(gris=.8, contraste=.9, relief=1.2, rug=1.1, eau=0, macro=.7)),
+ ('battiture', 'rusty_metal_04', (.05, .052, .06), (.11, .11, .12), dict(gris=.8, contraste=.7, relief=.4, rug=.55, metal=.8, eau=0, macro=.1)),
+ ('acier', 'rusty_metal_04', (.23, .22, .21), (.36, .35, .335), dict(gris=.85, contraste=.75, relief=.4, rug=.52, metal=1, eau=0, macro=.25)),
+ ('cuir', 'cuir', (.13, .062, .030), (.20, .105, .052), dict(gris=.1, relief=1, rug=.85, eau=0, macro=.45, face=0)),
+ ('gres', 'platre', (.31, .265, .20), (.31, .265, .20), dict(gris=.5, contraste=.8, relief=1.2, eau=.1, macro=.5)),
+ ('terre cuite', 'platre', (.20, .095, .055), (.29, .16, .10), dict(gris=.8, contraste=1.1, relief=1.2, rug=.72, eau=0, macro=.35)),
+ ('cire', 'platre', (.70, .60, .42), (.70, .60, .42), dict(gris=.7, contraste=.3, relief=.2, rug=.5, eau=0, macro=0)),
+]
+D = dict(gris=0., contraste=1., relief=1., rug=1., metal=0., lisere=0., eau=.3, crue=0., mousse=0., macro=.3, vent=0., suie=0., face=2, franc=0., grain=0., fil=0., maille=1.)
+moy = {}
+def moyenne(t):
+    if t not in moy: a = np.asarray(Image.open(T+t+'/'+t+'_diff_2k.jpg').convert('RGB').resize((256, 256), Image.BOX), float)/255; moy[t] = (np.where(a <= .04045, a/12.92, ((a+.055)/1.055)**2.4)).reshape(-1, 3).mean(0)
+    return moy[t]
+R = []
+for nom, t, a, b, r in M:
+    q = {**D, **r}; m = moyenne(t); m = m*(1-q['gris'])+m@[.2126, .7152, .0722]*q['gris']; m = .18*(1-q['contraste'])+m*q['contraste']
+    R.append(dict(nom=nom, photo=t, cible=[round(float((x+y)/2), 4) for x, y in zip(a, b)], a=[round(float(x), 4) for x in np.array(a)/m], b=[round(float(x), 4) for x in np.array(b)/m], **q))
+json.dump(dict(matieres=R), open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'matieres.json'), 'w'), indent=0)
+print(len(R), {k: v.round(3).tolist() for k, v in moy.items()})

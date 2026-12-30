@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: pierre fontaine
+  m_Shader: {fileID: 4800000, guid: c7aadb30d13870d47b8710bcc30b5861, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 0da481adcf01bc74bafc1ea731b24c22, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Masque:
+        m_Texture: {fileID: 2800000, guid: 3a4306b828a931d458c31c600a41724c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normale:
+        m_Texture: {fileID: 2800000, guid: bbedcef1163772c46ad90a7347c8d986, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contraste: 1.35
+    - _Crue: 0
+    - _Eau: 0.3
+    - _Face: 2
+    - _Fil: 0
+    - _Franc: 0
+    - _Grain: 0.22
+    - _Gris: 0.55
+    - _Lisere: 0
+    - _Macro: 0.5
+    - _Maille: 4
+    - _Metal: 0
+    - _Mousse: 0.7
+    - _Relief: 1.4
+    - _Rugosite: 0.8
+    - _Suie: 0
+    - _Vent: 0
+    m_Colors:
+    - _Teinte: {r: 0.5879, g: 0.5477, b: 0.4678, a: 1}
+    - _Teinte2: {r: 0.8373, g: 0.7932, b: 0.7017, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

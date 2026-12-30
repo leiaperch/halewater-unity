@@ -1,0 +1,536 @@
+@bran|Bran
+> cle,berceuse,!mains,onguent -> gants
+> cle,onguent,!mains -> gants
+> mains -> mains_apres
+> cle,liste -> liste
+> cle -> encore
+> -> debut
+# debut
+Doucement, ça brûle. Attends… c'est toi, de la maison du haut ! Tu m'arrivais à la ceinture et tu me volais mes clous.
+- Des clous ? | clous
+- On m'a dit que tu avais ma clé. | cle
+# clous
+Des poignées entières. Tu les plantais dans la porte pour compter les jours. Je t'appelais le Clou, et tu répondais, en plus.
+- Je ne m'en souviens pas. | oubli
+- Ça me dit quelque chose. | oubli
+# oubli
+Six ans, on oublie. Et puis vous êtes partis du jour au lendemain, sans dire au revoir à personne. J'ai cru que j'avais fait quelque chose.
+- Tu sais pourquoi on est partis ? | pourquoi
+- Je viens pour la clé. | cle
+# pourquoi
+Non. Le matin, les volets étaient fermés, et ils le sont restés vingt ans. Si quelqu'un sait, c'est Hester Pell, aux thermes. Moi, on ne m'a rien dit.
+- Et la clé ? | cle
+# cle
+Tiens. La crue avait mangé la serrure, je l'ai refaite. C'est la maison au bout de la ruelle, en face. Si la porte coince, pousse avec l'épaule.
+- Combien je te dois ? | prix || cle
+- Merci, Bran. | adieu || cle
+# prix
+Rien du tout. Rends-moi mes clous, un jour.
+- Pourquoi tu portes des gants pour marteler ? | esquive || gants
+- D'accord. | fin
+# adieu
+Va voir ta maison. Et repasse manger, tu as une tête à sauter des repas.
+- Pourquoi tu portes des gants pour marteler ? | esquive || gants
+- À plus tard. | fin
+# esquive
+Des gants ? C'est la mode à Merrowgate, paraît-il. Allez, file, j'ai un fer qui refroidit.
+- J'y vais. | fin
+# encore
+Alors, le Clou, elle tient debout, cette maison ?
+- Elle tient. | tient
+- Tu fais toujours de la magie ici ? | magie | julian1
+- Je repasserai. | fin
+# tient
+Évidemment qu'elle tient. C'est ton grand-père qui a monté la charpente, et le mien qui a fait les clous.
+- Je repasserai. | fin
+# magie
+Moins fort. Oui, j'en fais, et j'apprends aux autres. Le signe chauffe le fer mieux que le charbon. Tu veux que je m'en prive parce qu'un roi a peur ?
+- On dit qu'elle se paie. | paie
+- Le recensement te cherche. | cherche
+# paie
+C'est la couronne qui le dit. Vingt ans que je me brûle au fer, et là, d'un coup, ce serait la faute du signe ?
+- Montre-moi tes mains. | refus || gants
+- Je n'ai rien dit. | fin
+# refus
+Ce sont des brûlures de forge. J'en ai depuis vingt ans. Change de sujet.
+- D'accord. | fin
+# cherche
+Qu'il cherche. L'officier est passé trois fois, il repart chaque fois avec un pichet et pas un nom.
+- Sois prudent. | fin
+# gants
+C'est quoi, ce pot ? Je n'ai rien commandé à Mira.
+- Elle dit que c'est pour tes mains. | mains
+- Elle s'inquiète pour toi. | mains
+# mains
+… Ferme la porte. Voilà, regarde. Ça a commencé par les ongles, à l'automne. Maintenant, c'est monté jusqu'aux poignets, et je ne sens plus la chaleur du fer.
+- Il faut que tu arrêtes. | arret || mains
+- Kit est au courant ? | kit || mains
+# kit
+Non. Je lui ai appris le même signe. Tu comprends pourquoi je crie que le prix n'existe pas ?
+- Dis-le-lui ce soir. | promis || kit
+- C'est à toi de voir. | silence
+# arret
+Et je dis quoi aux autres ? Que le roi avait raison ? J'ai donné ce signe à onze personnes, le Clou.
+- Dis-leur la vérité ce soir. | promis || kit
+- C'est à toi de voir. | silence
+# promis
+Bon. Ce soir. Je leur montrerai mes mains, ça ira plus vite que des phrases.
+- Merci. | fin
+# silence
+Oui. C'est à moi. Pose le pot là, et n'en parle pas.
+- Je n'en parlerai pas. | fin
+# mains_apres
+Son onguent pue la vase, mais je dors mieux. Tu lui diras.
+- Je lui dirai. | fin
+# liste
+Tu vas revoir l'officier, c'est ça ? Tu diras ce que tu veux. Je ne bougerai pas d'ici.
+- Je sais. | fin
+
+@kit|Kit Holloway
+> kit -> su
+> cle -> clous
+> -> debut
+# debut
+Bran est à l'enclume. Ne lui parle pas pendant qu'il frappe, il rate et c'est moi qui recommence.
+- Entendu. | fin
+# clous
+C'est toi qui lui volais ses clous ? Il me fait ranger la caisse par taille depuis que tu as écrit que tu revenais.
+- Je suis désolé pour toi. | fin
+- Il en manque encore ? | manque
+# manque
+Trois. Il les compte, si, si.
+- Je les chercherai. | fin
+# su
+Il veut nous parler ce soir, à tous. Il a dit d'amener les autres. D'habitude, quand il a cette tête-là, c'est un enterrement.
+- Écoute-le bien. | fin
+
+@julian|Julian Ashby
+> liste -> fin1
+> julian1 -> attend
+> lettre1 -> debut
+> -> tot
+# tot
+Le bureau est ouvert à ceux qui habitent la ville. Vous venez d'arriver, je crois. Installez-vous d'abord, je vous attendrai.
+- Je reviendrai. | fin
+# debut
+Vous avez repris la maison du haut. Je dois noter votre nom.
+- Et si je refuse ? | refus
+- Allez-y, notez. | note
+# refus
+Alors je le noterai quand même, avec le mot « refus » à côté. Le mot attire plus de monde que le nom. C'est la procédure.
+- Notez mon nom. | note
+# note
+Voilà. Avez-vous déjà tracé un signe ? Vu quelqu'un en tracer un ? Une bougie qui s'allume seule, une eau qui chauffe, des mains qui noircissent ?
+- Non, jamais. | non || julian1,menti
+- Une fois, enfant, à ce qu'on m'a écrit. | oui || julian1,avoue
+# non
+Bien. J'écris « non ». La liste part ce soir pour Merrowgate avec le messager, et tout le monde me répond non depuis trois semaines.
+- Que deviennent ceux qui disent oui ? | partent
+# oui
+… Vous auriez pu mentir, tout le monde le fait. Je n'écris rien pour l'instant. La liste part ce soir, vous avez jusque-là pour vous en souvenir autrement.
+- Que deviennent les gens de la liste ? | partent
+# partent
+On les invite à la capitale, pour les aider. Je recopie leurs noms, je mets la date de départ. Il y a une colonne pour la date de retour.
+- Et dans cette colonne ? | colonne
+# colonne
+Rien. Je n'ai encore rien écrit dedans.
+- Qui avez-vous sur votre liste ? | visites || doute
+# visites
+Personne de sûr. On me parle de l'herboriste, de la chapelle, du musicien de la taverne. Ils se taisent devant l'uniforme. À vous, ils parleront. Repassez avant ce soir, je vous le demande comme un service.
+- Je verrai. | fin
+# attend
+La liste part ce soir. Avez-vous parlé à l'herboriste, à la chapelle, à la taverne ?
+- Pas encore à tout le monde. | fin
+- Vous avez l'air fatigué. | fatigue
+# fatigue
+Je dors mal. Je relis des noms. Ma famille a donné des noms, elle aussi, autrefois, et personne chez nous n'a voulu me dire lesquels.
+- Reposez-vous. | fin
+# fin1
+Le messager est en bas, son cheval est sellé. Il me faut une liste. Qui avez-vous vu ?
+- Le forgeron, l'herboriste, et ceux de la chapelle. | couronne
+- Il n'y a que moi. | seul
+- Personne. | personne
+- J'ai vu la reine. Demandez-moi plutôt ce que j'ai vu. | reine | reine
+# reine
+La reine est en cure. C'est ce qui est écrit.
+- Elle ne sait plus son nom. C'est ça, la colonne vide. | brule
+# brule
+Alors c'est pour elle. On les envoie là-bas, et on essaie sur eux… Et c'est moi qui ai mis les dates.
+- Il y a un poêle derrière vous. | feu
+- Vous pouvez encore ne rien envoyer. | feu
+# feu
+Ce n'est pas la procédure.
+- Non. | fin || fin_feu
+# couronne
+Vous en êtes certain ? Je dois l'écrire avec vos mots, et vous signerez dessous.
+- J'en suis certain. | fin || fin_couronne
+- Attendez. Laissez-moi recommencer. | fin1
+# seul
+Un seul nom. Le vôtre. Ils se contenteront peut-être d'un seul nom, c'est vrai. Vous partiriez cette nuit.
+- Je partirai cette nuit. | fin || fin_seul
+- Attendez. Laissez-moi recommencer. | fin1
+# personne
+Personne. J'écris « néant », et le messager emporte une page blanche. Quelqu'un reviendra au printemps, avec moins de patience que moi.
+- Alors on verra au printemps. | fin || fin_personne
+- Attendez. Laissez-moi recommencer. | fin1
+
+@silas|Silas Penrow
+> julian1 -> apres
+> -> debut
+# debut
+Asseyez-vous, ne touchez à rien, l'encre n'est pas sèche. L'officier est au bureau, juste là.
+- Merci. | fin
+# apres
+Quarante-deux départs depuis la crue. Je les recopie en trois exemplaires. J'ai demandé où ranger les retours, on m'a dit que le tiroir viendrait plus tard.
+- Et il est venu ? | non
+# non
+Non. J'y range mon pain et mon fromage.
+- Bonne soirée. | fin
+
+@mira|Mira Varenne
+> onguent,mains -> soigne
+> onguent -> porte
+> mira1 -> encore
+> julian1 -> debut
+> -> avant
+# avant
+Tu tousses. Bois ça. C'est amer, c'est normal.
+- Je ne tousse pas. | tousse
+- Merci. | fin
+# tousse
+Tu tousseras demain. Tu dors dans une maison fermée depuis vingt ans. Ouvre les fenêtres et reviens quand tu auras de la fièvre.
+- Entendu. | fin
+# debut
+C'est l'officier qui t'envoie. Tu as de l'encre sur la manche. Assieds-toi quand même, tu as les doigts gelés.
+- Il veut des noms avant ce soir. | noms
+- Pourquoi mes doigts sont gelés ? | froid
+# froid
+Parce que tu as touché un signe, ou qu'un signe t'a touché. Ça commence toujours par le froid. Chez les Varenne, on apprenait ça avant de savoir lire, et on me demandait de sourire quand même.
+- Et ensuite ? | ensuite
+- L'officier veut des noms. | noms
+# ensuite
+Ensuite, on dort trop. Ensuite, ce sont les mains qui changent. Après, je ne sais pas, je n'ai jamais voulu regarder.
+- Tu soignes quelqu'un qui en est là ? | soigne_qui
+# noms
+Dis-lui que je vends de la sauge. C'est vrai, en plus.
+- Tu soignes des éveillés, non ? | soigne_qui
+- Je lui dirai ça. | pot
+# soigne_qui
+Je soigne des mains. Je ne demande pas ce qu'elles ont fait. Et toi non plus, si tu veux que je continue à te servir à boire.
+- Je ne demanderai rien. | pot
+- Il s'agit de Bran. Il cache ses mains. | bran | gants
+# bran
+… Il t'a dit ça ? Non, bien sûr que non. Il croit que je ne vois rien. Il m'achète de l'onguent « pour le cheval », et il n'a pas de cheval.
+- Donne-moi le pot, je le lui porterai. | donne
+# pot
+Tiens, puisque tu passes par la forge. Donne ce pot à Bran et dis-lui que c'est pour ses mains. S'il fait une blague, n'aie pas l'air de la trouver drôle.
+- Je le lui porterai. | fin || mira1,onguent
+- Porte-le toi-même. | fin || mira1
+# donne
+Matin et soir, sous les gants. Et dis-lui qu'il arrête, avant que ça passe les coudes. Moi, il ne m'écoute pas.
+- J'y vais. | fin || mira1,onguent
+# encore
+Si tu changes d'avis, le pot est toujours sur le comptoir.
+- Donne, je passe à la forge. | fin || onguent
+- Pas maintenant. | fin
+# porte
+Le pot ne va pas marcher jusqu'à la forge tout seul.
+- J'y vais. | fin
+# soigne
+Il t'a montré ? À toi, au bout d'une journée… Il a dû avoir très peur. Merci. Tiens, prends de la sauge, et ouvre tes fenêtres.
+- Merci, Mira. | fin
+
+@lysandre|Lysandre
+> lysandre1 -> encore
+> julian1 -> debut
+> -> avant
+# avant
+Une tête nouvelle. D'habitude, les gens quittent cette ville, ils n'y reviennent pas. Tu veux une chanson triste ou une chanson fausse ?
+- Une triste. | triste
+- Aucune, merci. | fin
+# triste
+Reviens plus tard, alors. Avant le coucher du soleil, je ne chante que du faux.
+- D'accord. | fin
+# debut
+Tu cherches quelqu'un, et tu le cherches mal. On ne regarde pas les gens dans les yeux à la taverne, ils croient qu'on veut leur argent.
+- On m'a parlé d'un musicien qui en sait long. | sait
+- Je cherche ceux qui tracent des signes. | direct
+# direct
+Pas si fort. Tu viens de faire taire trois tables. Assieds-toi, prends l'air de quelqu'un qui aime la musique.
+- Et toi, tu en traces ? | trace
+- Que sais-tu ? | sait
+# trace
+Moi, je joue du luth, c'est déjà mal vu. Je préfère écouter. Les gens racontent tout à un homme qui accorde son instrument.
+- Et tu répètes à qui ? | repete
+# repete
+Bonne question. Tu es la première personne qui me la pose. Je te chante quelque chose, à la place ?
+- Réponds. | repond
+- Va pour la chanson. | chanson
+# repond
+Je répète un peu à tout le monde, et jamais la même chose. Comme ça, chacun croit que je suis à lui. Ça me coûte cher en vin.
+- Que dit-on de la reine ? | sait
+# sait
+On dit que la reine prend les eaux. On dit aussi que son coiffeur est rentré à Merrowgate au bout de deux jours, parce qu'elle lui demandait chaque matin qui il était. Voilà ce que j'ai de mieux.
+- Tu l'as vue ? | vue
+# vue
+De loin, aux thermes. Elle fredonnait. J'ai une bonne oreille, je n'ai pas reconnu l'air, et ça ne m'arrive jamais.
+- Chante-le-moi. | chanson
+# chanson
+Ça monte de trois notes, ça redescend de deux, et ça s'arrête avant la fin. Comme une berceuse qu'on aurait oubliée au milieu.
+- … Je connais cet air. | connais || lysandre1
+# connais
+Alors toi, tu es plus intéressant que tu n'en as l'air. Va voir la vieille Hester Pell, au bord du bassin. Elle connaît toutes les berceuses de cette ville, et tous ceux qui les chantaient.
+- Merci, Lysandre. | fin
+# encore
+Si tu retrouves la fin de cette berceuse, viens me la chanter. J'offre le vin.
+- C'est promis. | fin
+
+@gideon|Gideon Tabb
+> lysandre1 -> apres
+> -> debut
+# debut
+Entre, ferme derrière toi, la vapeur me gondole les tables. Tu bois quelque chose ?
+- Une bière. | biere
+- Plus tard. | fin
+# biere
+Tiens. La première est pour la maison du haut. Ton grand-père a laissé une ardoise, je te la montrerai un jour où tu seras de bonne humeur.
+- Merci. | fin
+# apres
+Il t'a joué la berceuse ? Il la gratte tous les soirs depuis une semaine. Mes habitués deviennent nostalgiques, et les nostalgiques ne commandent rien.
+- Bon courage. | fin
+
+@ilse|Sœur Ilse
+> ilse1 -> encore
+> julian1 -> debut
+> -> avant
+# avant
+Tu as froid aux doigts ? Viens, on a du feu et de la soupe.
+- Merci, ma sœur. | fin
+# debut
+Tu as froid aux doigts. Approche-toi du brasero. Ici, on ne demande pas son nom à quelqu'un qui a faim.
+- L'officier dit que vous cachez des éveillés. | cache
+- D'où vient ce froid ? | froid
+# froid
+De l'eau, je crois. Elle a dormi très longtemps, et la crue l'a réveillée. Certains d'entre nous avec. Tu n'as rien fait de mal.
+- Mira dit que c'est le début d'autre chose. | mira | mira1
+- Vous cachez des éveillés ? | cache
+# mira
+Mira voit des plaies, c'est son métier. Moi, je vois des gens qui se réveillent. Nous avons sans doute raison toutes les deux, et ça ne m'aide pas à dormir.
+- Vous cachez des éveillés ? | cache
+# cache
+Je garde des lits. Ceux qui y dorment ont peur, voilà ce que je sais d'eux. Celui du fond s'appelle Tom, il a neuf ans. Tu veux que je continue la liste ?
+- Non. | non
+- Il faudra bien que quelqu'un réponde à l'officier. | repond
+# non
+Merci. Il y a une porte, sous les bains, que l'eau recouvrait. Je crois que nous finirons par comprendre ce qu'elle garde. En attendant, je fais de la soupe.
+- Une porte ? | porte || ilse1
+- Je dois y aller. | fin || ilse1
+# repond
+Alors réponds-lui, et regarde bien les lits avant de sortir. Je ne te retiens pas. Prends du pain.
+- … | non
+# porte
+On la voit quand le bassin est bas. Ceux qui l'ont vue disent qu'elle est chaude. Hester la connaît depuis toujours, et elle fait semblant que c'est un mur.
+- J'irai voir Hester. | fin
+# encore
+Tom a mangé deux bols. Tu peux revenir quand tu veux, tu sais. Même sans raison.
+- Merci. | fin
+
+@rowan|Rowan
+> -> debut
+# debut
+Pardon, je balaie. Les cendres se mettent partout, et Sœur Ilse dit qu'il faut les garder. Alors je les balaie et je les remets.
+- Il y a longtemps que tu es ici ? | longtemps
+- Bon courage. | fin
+# longtemps
+Depuis la crue. Notre maison était sur le quai. Ici, les murs sont chauds la nuit, je n'ai jamais demandé pourquoi.
+- Bonne soirée. | fin
+
+@hester|Hester Pell
+> reine -> apres
+> berceuse -> berceuse
+> hester1 -> encore
+> lettre1,lysandre1 -> debut
+> lettre1 -> lettre
+> -> avant
+# avant
+Tiens, une paire de jambes que je ne connais pas. Ou plutôt si. Tu as ouvert ta maison ? Non ? Alors va d'abord ouvrir ta maison, on parlera après.
+- Vous me connaissez ? | connait
+- J'y vais. | fin
+# connait
+Je connais tout le monde, je suis dans l'eau depuis soixante-dix ans. Le boulanger du quai s'est remarié, à propos. Avec sa belle-sœur !
+- Je reviendrai. | fin
+# lettre
+Tu as trouvé la première. Bien. Ça te fait une drôle de figure, la même que ton parent quand il me les a données.
+- Il y en a d'autres ? | autres
+- Pourquoi ne pas me les avoir envoyées ? | envoyer
+# debut
+Tu as trouvé la première, et le musicien t'a chanté l'air. Il a une jolie voix, ce garçon, il devrait moins boire.
+- D'où vient cette berceuse ? | air
+- Il y a d'autres lettres ? | autres
+# air
+De chez toi. On la chantait dans ta maison, et nulle part ailleurs. Le reste, ce n'est pas à moi de le raconter.
+- Il y a d'autres lettres ? | autres
+# envoyer
+On m'a fait promettre de les garder tant que tu ne reviendrais pas. Je n'ai jamais su si c'était bien. Vingt ans, ça fait beaucoup de bains pour y penser.
+- Il y en a d'autres ? | autres
+# autres
+Il y a des choses que je raconte et d'autres que je garde. Tu trouveras le reste chez toi, dans le coffre au pied du mur. Tiens, voilà sa clé. Elle sent le savon, je la cache dans ma serviette.
+- Merci, Hester. | fin || hester1
+- Qui est la dame, là-bas ? | dame || hester1
+# dame
+Elle est en cure. On ne lui parle pas, le vieux monsieur en robe n'aime pas ça. Va lire, d'abord.
+- J'y vais. | fin
+# encore
+Le coffre, au pied du mur. Pas l'armoire, dans l'armoire il n'y a que des mites.
+- J'y vais. | fin
+# berceuse
+Tu l'as lue. Tu avais six ans, et tu as recopié dans la buée ce que la chanson dessinait. L'eau a gelé dans la bassine, au mois de juin. Ils sont partis avant le matin.
+- C'était ma faute. | faute
+- Qui d'autre la chantait ? | dame2
+# faute
+Tu avais six ans. On ne met pas une faute sur quelqu'un qui n'atteint pas la poignée de la porte.
+- La dame, là-bas, fredonne le même air. | dame2
+# dame2
+Oui. Elle l'a entendue ici, petite, un été. C'est tout ce qui lui reste, je crois. Va t'asseoir à côté d'elle, si tu veux. Moi, j'occupe le vieux monsieur, il adore qu'on lui parle de ses robes.
+- Merci. | fin || voir_reine
+# apres
+Alors tu sais. Ne fais pas cette tête. Va plutôt dire à ce pauvre officier ce qu'on fait des gens de sa liste.
+- J'y vais. | fin
+
+@orvane|Maître Orvane
+> reine -> apres
+> lettre1 -> debut
+> -> avant
+# avant
+Quel plaisir de voir un visage reposé. Les bains sont réservés cet après-midi, mais je ne vous chasse pas, je vous l'annonce.
+- Je ne reste pas. | fin
+# debut
+L'héritier de la maison du haut ! On m'a dit le plus grand bien de votre famille. On m'a dit aussi qu'elle était partie vite. J'espère que vous nous resterez plus longtemps.
+- Que faites-vous des gens de la liste ? | liste
+- Qui est cette dame ? | dame
+# liste
+Nous les logeons, nous les soignons, nous apprenons d'eux. Certains se montrent très généreux. Vous avez de belles mains, à propos. Gardez-les longtemps ainsi.
+- C'est une menace ? | menace
+- Bonne soirée. | fin
+# menace
+Un compliment. À mon âge, on ne les distingue plus très bien.
+- Bonne soirée. | fin
+# dame
+Une curiste. Elle a besoin de calme, et moi de votre discrétion. Vous serez assez aimable pour m'accorder les deux.
+- Bien sûr. | fin
+# apres
+Vous lui avez parlé. Et elle vous a répondu, ce qu'elle n'a pas fait pour moi depuis l'automne… Il faudra revenir. Je vous le demande poliment, cette fois-ci.
+- Combien sont morts pour elle ? | morts
+- Non. | non
+# morts
+Vous dites « morts ». Moi, je dis que je n'ai pas encore réussi. Le roi l'aime, voyez-vous. Que feriez-vous à ma place ?
+- Pas ça. | fin
+# non
+Quel dommage. La liste part ce soir, je crois. Je la lirai avec beaucoup d'attention.
+- Adieu. | fin
+
+@reine|La dame en cure
+> reine -> apres
+> voir_reine -> debut
+> -> avant
+# avant
+Bonjour. Est-ce que vous êtes la personne qui apporte les serviettes ?
+- Non, madame. | fin
+# debut
+Bonjour. Vous êtes déjà venu ? On me dit que les gens sont déjà venus. Je dis oui, pour ne pas leur faire de peine.
+- Vous fredonniez un air. | air
+# air
+Ah oui ? Il est là quand je me réveille. Il monte, il redescend, et après, il n'y a plus rien. C'est agaçant, comme un mot qu'on a sur la langue.
+- Je connais la fin. | chante
+# chante
+Oh. Alors c'était ça. « Et l'eau s'en va, et toi tu restes. » … J'étais petite. Il y avait une fenêtre, et quelqu'un me tenait la main. Comment est-ce que je m'appelle ?
+- Je ne sais pas si j'ai le droit de vous le dire. | nom || reine
+- Vous êtes la reine. | nom || reine
+# nom
+Ah. Ce n'est pas grave. Ne me le dites pas, je le perdrais encore. Dites à ceux qu'on m'amène que je suis désolée. Ils sont gentils, et après, ils ne reviennent plus.
+- Je le leur dirai. | fin
+# apres
+Bonjour. Est-ce que vous êtes déjà venu ?
+- Oui. | fin
+
+@linnet|Linnet Shaw
+> -> debut
+# debut
+Serviettes chaudes à droite, sabots à gauche. Et ne parlez pas à la dame du fond, elle vous demanderait votre nom toute la soirée.
+- Elle est là depuis longtemps ? | temps
+- Merci. | fin
+# temps
+Depuis la crue. Je la coiffe le matin. Elle me remercie comme si c'était la première fois, et pour elle, c'est la première fois.
+- Merci. | fin
+
+@agnes|Agnes Thorley
+> liste -> tard
+> -> debut
+# debut
+J'ai vendu mes dernières pommes avant neuf heures. Les gens font des réserves, et pas un ne sait me dire pour quoi.
+- Il reste des poireaux ? | poireaux
+- Bonne journée. | fin
+# poireaux
+Il reste toujours des poireaux. Prends-en un, tu as la mine de la maison du haut. Tu tiens ça de ta grand-mère.
+- Merci. | fin
+# tard
+Le messager a fait seller son cheval. Tu as l'air de courir après quelque chose, toi. Le recensement, c'est au bout de la place.
+- J'y vais. | fin
+
+@oswin|Oswin Marl
+> -> debut
+# debut
+La rivière a monté d'une main en une heure, et puis elle est redescendue d'un coup. Trente ans que je passe les gens, je n'avais jamais vu ça.
+- Vous passez encore des gens ? | passe
+- Bonne journée. | fin
+# passe
+Trois, cette nuit. Ils ont payé d'avance et n'ont rien demandé. J'aurais préféré qu'ils marchandent.
+- Bonne journée. | fin
+
+@nell|Nell Carrow
+> -> debut
+# debut
+Attention à la bassine. L'eau des thermes sort plus chaude depuis la crue, je n'ai plus besoin de bois. Je devrais me réjouir, et je n'y arrive pas.
+- Pourquoi ? | pourquoi
+- Bon courage. | fin
+# pourquoi
+Parce que rien ne chauffe tout seul. Quelqu'un paie le bois, c'est forcé. Je me demande qui.
+- Moi aussi. | fin
+
+@hugh|Hugh Dallow
+> julian1 -> apres
+> -> debut
+# debut
+Vous êtes d'ici ? Alors passez au recensement, sur la place. C'est obligatoire et c'est vite fait.
+- J'irai. | fin
+# apres
+On m'a dit de compter les fenêtres allumées devant la forge. Il y en a deux. Il y en a toujours eu deux. J'écris deux.
+- Bonne ronde. | fin
+
+@aveline|Dame Aveline Rothwell
+> -> debut
+# debut
+Je suis venue prendre les eaux, et l'on me tient à la porte parce qu'une autre dame les prend. Une autre dame ! Personne ne veut me dire laquelle.
+- C'est peut-être quelqu'un d'important. | important
+- Bonne soirée, madame. | fin
+# important
+Plus important que moi, il n'y a que la famille royale. Ne riez pas.
+- Je ne ris pas. | fin
+
+@amos|Amos Fairley
+> liste -> tard
+> -> debut
+# debut
+Par ordre du roi, chacun viendra dire son nom et ce qu'il sait des signes ! … Pardon. Je crie toute la journée, je n'arrive plus à parler normalement.
+- Où est la forge ? | forge
+- Où est la place ? | place
+- Bon courage. | fin
+# forge
+La grande porte ouverte, avec la fumée au-dessus. Suivez le bruit, il ne s'arrête jamais.
+- Merci. | fin
+# place
+Au bout de la rue, du côté du soleil. Le recensement est tout au fond, le marché est devant.
+- Merci. | fin
+# tard
+La liste part ce soir ! Dernier appel ! … Vous croyez qu'ils reviennent, vous, ceux qui partent ?
+- Demandez à l'officier. | fin

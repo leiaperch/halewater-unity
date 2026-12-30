@@ -1,0 +1,2956 @@
+{
+"matieres": [
+{
+"nom": "chene",
+"photo": "bois_plein",
+"cible": [
+0.1175,
+0.083,
+0.0555
+],
+"a": [
+1.76,
+2.1777,
+2.6038
+],
+"b": [
+3.1058,
+4.0551,
+5.0021
+],
+"gris": 0.25,
+"contraste": 1.25,
+"relief": 1.5,
+"rug": 1.05,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.18,
+"crue": 0.8,
+"mousse": 0.0,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "bois gris",
+"photo": "bois_plein",
+"cible": [
+0.175,
+0.145,
+0.1125
+],
+"a": [
+2.4801,
+3.1811,
+3.6004
+],
+"b": [
+4.1971,
+5.6048,
+6.5257
+],
+"gris": 0.3,
+"contraste": 1.2,
+"relief": 1.4,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.3,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "volige",
+"photo": "bois_plein",
+"cible": [
+0.105,
+0.0775,
+0.0535
+],
+"a": [
+1.2215,
+1.1303,
+0.9275
+],
+"b": [
+1.6286,
+1.5651,
+1.2779
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.0,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "porte",
+"photo": "weathered_planks",
+"cible": [
+0.1275,
+0.077,
+0.0455
+],
+"a": [
+1.6832,
+1.5269,
+1.2983
+],
+"b": [
+2.4046,
+2.2657,
+1.9835
+],
+"gris": 0.2,
+"contraste": 1.15,
+"relief": 1.2,
+"rug": 0.8,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.12,
+"crue": 0.9,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "volet",
+"photo": "weathered_planks",
+"cible": [
+0.1025,
+0.085,
+0.0675
+],
+"a": [
+1.323,
+2.0459,
+1.9205
+],
+"b": [
+2.2932,
+1.4322,
+1.1297
+],
+"gris": 0.7,
+"contraste": 1.1,
+"relief": 1.2,
+"rug": 0.9,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.15,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "enduit blanc",
+"photo": "platre",
+"cible": [
+0.505,
+0.455,
+0.365
+],
+"a": [
+0.7259,
+0.7185,
+0.6825
+],
+"b": [
+0.834,
+0.8383,
+0.8273
+],
+"gris": 0.2,
+"contraste": 1.1,
+"relief": 1.3,
+"rug": 1.05,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.7,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "enduit",
+"photo": "chaux",
+"cible": [
+0.54,
+0.475,
+0.365
+],
+"a": [
+1.7214,
+1.4987,
+1.1626
+],
+"b": [
+1.9968,
+1.8912,
+1.6665
+],
+"gris": 0.1,
+"contraste": 0.6,
+"relief": 1.3,
+"rug": 1.1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.12,
+"crue": 1,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "mortier",
+"photo": "chaux",
+"cible": [
+0.27,
+0.235,
+0.185
+],
+"a": [
+0.7489,
+0.6767,
+0.5809
+],
+"b": [
+0.7489,
+0.6767,
+0.5809
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.15,
+"crue": 0.9,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "moellon",
+"photo": "calcaire",
+"cible": [
+0.265,
+0.2315,
+0.183
+],
+"a": [
+0.3683,
+0.3488,
+0.3242
+],
+"b": [
+0.4992,
+0.4668,
+0.4268
+],
+"gris": 0.45,
+"contraste": 1.5,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.2,
+"crue": 0.9,
+"mousse": 0.6,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "pierre claire",
+"photo": "calcaire",
+"cible": [
+0.415,
+0.37,
+0.295
+],
+"a": [
+0.6617,
+0.6192,
+0.5471
+],
+"b": [
+0.8639,
+0.8127,
+0.7187
+],
+"gris": 0.6,
+"contraste": 1.3,
+"relief": 1.1,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.15,
+"crue": 0.8,
+"mousse": 0.4,
+"macro": 0.45,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "dalle",
+"photo": "calcaire",
+"cible": [
+0.25,
+0.2325,
+0.2025
+],
+"a": [
+0.3622,
+0.3609,
+0.3637
+],
+"b": [
+0.461,
+0.4578,
+0.4546
+],
+"gris": 0.5,
+"contraste": 1.5,
+"relief": 1.1,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.55,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "pave",
+"photo": "dark_rock_02",
+"cible": [
+0.17,
+0.155,
+0.1385
+],
+"a": [
+2.6785,
+2.7865,
+2.95
+],
+"b": [
+5.9946,
+6.0279,
+5.932
+],
+"gris": 0.55,
+"contraste": 1.0,
+"relief": 0.8,
+"rug": 0.9,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.62,
+"crue": 0.0,
+"mousse": 0.25,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "joint",
+"photo": "brown_mud_02",
+"cible": [
+0.0975,
+0.077,
+0.056
+],
+"a": [
+1.0014,
+0.9418,
+0.9333
+],
+"b": [
+1.6023,
+1.5589,
+1.5555
+],
+"gris": 0.2,
+"contraste": 1.0,
+"relief": 1.2,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.6,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "terre",
+"photo": "gravel_ground_01",
+"cible": [
+0.12,
+0.1,
+0.065
+],
+"a": [
+0.4194,
+0.4341,
+0.4265
+],
+"b": [
+0.4194,
+0.4341,
+0.4265
+],
+"gris": 0.1,
+"contraste": 1.0,
+"relief": 1.0,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.35,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "tuile",
+"photo": "chaux",
+"cible": [
+0.24,
+0.111,
+0.0675
+],
+"a": [
+0.4218,
+0.1808,
+0.111
+],
+"b": [
+0.7691,
+0.3767,
+0.2374
+],
+"gris": 0.8,
+"contraste": 1.3,
+"relief": 1.4,
+"rug": 1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.32,
+"crue": 0.0,
+"mousse": 0.9,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "brique",
+"photo": "chaux",
+"cible": [
+0.27,
+0.125,
+0.08
+],
+"a": [
+0.4962,
+0.2135,
+0.1419
+],
+"b": [
+0.8435,
+0.4144,
+0.271
+],
+"gris": 0.8,
+"contraste": 1.3,
+"relief": 1.4,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.3,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "fer",
+"photo": "rusty_metal_04",
+"cible": [
+0.0625,
+0.0515,
+0.0445
+],
+"a": [
+0.5189,
+0.5231,
+0.5217
+],
+"b": [
+0.7783,
+0.6742,
+0.5838
+],
+"gris": 0.65,
+"contraste": 0.9,
+"relief": 0.7,
+"rug": 0.8,
+"metal": 0.35,
+"lisere": 0.0,
+"eau": 0.15,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "cuivre",
+"photo": "rusty_metal_04",
+"cible": [
+0.175,
+0.315,
+0.2575
+],
+"a": [
+1.546,
+3.095,
+2.6225
+],
+"b": [
+1.8359,
+3.4045,
+2.8901
+],
+"gris": 0.75,
+"contraste": 0.8,
+"relief": 0.5,
+"rug": 0.85,
+"metal": 0.1,
+"lisere": 0.0,
+"eau": 0.25,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "couverture laine",
+"photo": "laine",
+"cible": [
+0.19,
+0.071,
+0.043
+],
+"a": [
+0.6507,
+0.2373,
+0.1455
+],
+"b": [
+0.8038,
+0.3062,
+0.1837
+],
+"gris": 0.9,
+"contraste": 1.5,
+"relief": 1.1,
+"rug": 1.15,
+"metal": 0.0,
+"lisere": 0.7,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "couverture grise",
+"photo": "couverture",
+"cible": [
+0.21,
+0.1975,
+0.1775
+],
+"a": [
+0.8758,
+0.8415,
+0.7859
+],
+"b": [
+1.2879,
+1.2359,
+1.1382
+],
+"gris": 0.75,
+"contraste": 0.8,
+"relief": 1.0,
+"rug": 1.1,
+"metal": 0.0,
+"lisere": 0.5,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "bronze",
+"photo": "rusty_metal_04",
+"cible": [
+0.175,
+0.2025,
+0.1375
+],
+"a": [
+2.0175,
+1.447,
+0.7251
+],
+"b": [
+1.0526,
+2.3339,
+1.9337
+],
+"gris": 0.7,
+"contraste": 0.7,
+"relief": 0.45,
+"rug": 0.62,
+"metal": 0.6,
+"lisere": 0.0,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.95,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "pierre thermes",
+"photo": "calcaire",
+"cible": [
+0.415,
+0.36,
+0.2775
+],
+"a": [
+0.6256,
+0.5715,
+0.4885
+],
+"b": [
+0.8167,
+0.7559,
+0.6652
+],
+"gris": 0.55,
+"contraste": 1.4,
+"relief": 1.2,
+"rug": 0.8,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.3,
+"crue": 0.6,
+"mousse": 0.0,
+"macro": 0.55,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "dalle thermes",
+"photo": "calcaire",
+"cible": [
+0.325,
+0.2875,
+0.225
+],
+"a": [
+0.4446,
+0.4225,
+0.3839
+],
+"b": [
+0.6257,
+0.5898,
+0.5253
+],
+"gris": 0.5,
+"contraste": 1.5,
+"relief": 0.9,
+"rug": 0.55,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.7,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "tesselle claire",
+"photo": "platre",
+"cible": [
+0.495,
+0.44,
+0.34
+],
+"a": [
+0.8812,
+0.8186,
+0.6823
+],
+"b": [
+1.1015,
+1.0285,
+0.8643
+],
+"gris": 0.6,
+"contraste": 0.8,
+"relief": 0.5,
+"rug": 0.5,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.5,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "tesselle bleue",
+"photo": "platre",
+"cible": [
+0.0375,
+0.1225,
+0.135
+],
+"a": [
+0.0511,
+0.178,
+0.2178
+],
+"b": [
+0.1023,
+0.3351,
+0.3702
+],
+"gris": 0.8,
+"contraste": 0.8,
+"relief": 0.5,
+"rug": 0.42,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.5,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "tesselle brique",
+"photo": "platre",
+"cible": [
+0.29,
+0.1075,
+0.0575
+],
+"a": [
+0.5113,
+0.178,
+0.098
+],
+"b": [
+0.6749,
+0.2722,
+0.1525
+],
+"gris": 0.8,
+"contraste": 0.8,
+"relief": 0.5,
+"rug": 0.5,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.5,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "laiton soleil",
+"photo": "rusty_metal_04",
+"cible": [
+0.66,
+0.43,
+0.18
+],
+"a": [
+4.6195,
+3.1335,
+1.2888
+],
+"b": [
+5.2155,
+3.6035,
+1.611
+],
+"gris": 0.6,
+"contraste": 0.5,
+"relief": 0.4,
+"rug": 0.55,
+"metal": 0.45,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "laiton",
+"photo": "rusty_metal_04",
+"cible": [
+0.42,
+0.27,
+0.11
+],
+"a": [
+3.1293,
+2.1151,
+0.8861
+],
+"b": [
+3.1293,
+2.1151,
+0.8861
+],
+"gris": 0.6,
+"contraste": 0.5,
+"relief": 0.4,
+"rug": 0.6,
+"metal": 1,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "bois proche",
+"photo": "gravel_ground_01",
+"cible": [
+0.08,
+0.0685,
+0.0335
+],
+"a": [
+0.2181,
+0.2675,
+0.187
+],
+"b": [
+0.3635,
+0.3236,
+0.2045
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.0,
+"rug": 1.2,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.9,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "bois loin",
+"photo": "gravel_ground_01",
+"cible": [
+0.055,
+0.06,
+0.036
+],
+"a": [
+0.1999,
+0.2589,
+0.2104
+],
+"b": [
+0.1999,
+0.2589,
+0.2104
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.0,
+"rug": 1.2,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.9,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "buche",
+"photo": "bois_fendu",
+"cible": [
+0.325,
+0.23,
+0.14
+],
+"a": [
+0.6999,
+0.8705,
+1.1258
+],
+"b": [
+1.1198,
+1.4849,
+2.0264
+],
+"gris": 0.1,
+"contraste": 1.05,
+"relief": 1.1,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.08,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "buche bout",
+"photo": "bois_bout",
+"cible": [
+0.345,
+0.2525,
+0.1575
+],
+"a": [
+0.9382,
+1.0976,
+1.38
+],
+"b": [
+1.4595,
+1.8197,
+2.3999
+],
+"gris": 0.1,
+"contraste": 1.05,
+"relief": 1.1,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.06,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.15,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "ecorce",
+"photo": "ecorce",
+"cible": [
+0.0975,
+0.078,
+0.0585
+],
+"a": [
+1.5562,
+1.611,
+1.5708
+],
+"b": [
+2.4898,
+2.722,
+2.805
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.2,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "feuille",
+"photo": "lin",
+"cible": [
+0.0585,
+0.0885,
+0.025
+],
+"a": [
+0.1294,
+0.2538,
+0.0754
+],
+"b": [
+0.3438,
+0.4707,
+0.1341
+],
+"gris": 0.8,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.62,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.006,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.35,
+"fil": 0.6,
+"maille": 1
+},
+{
+"nom": "fleur",
+"photo": "lin",
+"cible": [
+0.585,
+0.29,
+0.235
+],
+"a": [
+2.2368,
+0.6546,
+0.4554
+],
+"b": [
+2.5215,
+1.7183,
+1.4903
+],
+"gris": 0.9,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0,
+"vent": 0.006,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "jute",
+"photo": "jute",
+"cible": [
+0.25,
+0.19,
+0.115
+],
+"a": [
+1.1142,
+1.124,
+1.115
+],
+"b": [
+1.1142,
+1.124,
+1.115
+],
+"gris": 0.0,
+"contraste": 1.0,
+"relief": 1.2,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile claire",
+"photo": "lin",
+"cible": [
+0.45,
+0.3925,
+0.3
+],
+"a": [
+1.1667,
+1.1055,
+1.0107
+],
+"b": [
+1.2752,
+1.2087,
+1.1171
+],
+"gris": 0.2,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1.4,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.12,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile rouge",
+"photo": "lin",
+"cible": [
+0.27,
+0.065,
+0.045
+],
+"a": [
+0.7607,
+0.191,
+0.1444
+],
+"b": [
+0.7607,
+0.191,
+0.1444
+],
+"gris": 0.6,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile bleue",
+"photo": "lin",
+"cible": [
+0.075,
+0.12,
+0.175
+],
+"a": [
+0.2113,
+0.3527,
+0.5615
+],
+"b": [
+0.2113,
+0.3527,
+0.5615
+],
+"gris": 0.6,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile rayee",
+"photo": "lin",
+"cible": [
+0.35,
+0.231,
+0.176
+],
+"a": [
+0.6762,
+0.1822,
+0.1348
+],
+"b": [
+1.296,
+1.1756,
+0.9947
+],
+"gris": 0.6,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1.3,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile guede",
+"photo": "lin",
+"cible": [
+0.1,
+0.1285,
+0.15
+],
+"a": [
+0.2395,
+0.3292,
+0.4332
+],
+"b": [
+0.324,
+0.4261,
+0.5294
+],
+"gris": 0.6,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.12,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "osier",
+"photo": "paille",
+"cible": [
+0.22,
+0.135,
+0.0625
+],
+"a": [
+0.6587,
+0.4657,
+0.3214
+],
+"b": [
+1.0461,
+0.7917,
+0.5714
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 0.6,
+"rug": 0.9,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.4,
+"fil": 0.6,
+"maille": 1.0
+},
+{
+"nom": "navet",
+"photo": "platre",
+"cible": [
+0.39,
+0.2925,
+0.2525
+],
+"a": [
+1.4615,
+1.3676,
+1.0907
+],
+"b": [
+0.6112,
+0.2325,
+0.3588
+],
+"gris": 0.7,
+"contraste": 0.5,
+"relief": 0.4,
+"rug": 0.55,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.26,
+"fil": 0.75,
+"maille": 1.4
+},
+{
+"nom": "oignon",
+"photo": "platre",
+"cible": [
+0.415,
+0.2075,
+0.074
+],
+"a": [
+0.7994,
+0.352,
+0.1131
+],
+"b": [
+1.0436,
+0.5905,
+0.2357
+],
+"gris": 0.8,
+"contraste": 0.7,
+"relief": 0.4,
+"rug": 0.42,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.05,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.45,
+"fil": 0.92,
+"maille": 1
+},
+{
+"nom": "croute",
+"photo": "platre",
+"cible": [
+0.395,
+0.2775,
+0.1375
+],
+"a": [
+0.5331,
+0.3659,
+0.1769
+],
+"b": [
+0.7431,
+0.5786,
+0.3352
+],
+"gris": 0.6,
+"contraste": 1.1,
+"relief": 0.9,
+"rug": 0.75,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.3,
+"fil": 0,
+"maille": 3
+},
+{
+"nom": "peau poireau",
+"photo": "platre",
+"cible": [
+0.445,
+0.48,
+0.285
+],
+"a": [
+1.4918,
+1.4898,
+1.1516
+],
+"b": [
+0.6497,
+0.8939,
+0.3403
+],
+"gris": 0.7,
+"contraste": 0.6,
+"relief": 0.4,
+"rug": 0.5,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.1,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.6,
+"fil": 0.95,
+"maille": 1.0
+},
+{
+"nom": "pate",
+"photo": "platre",
+"cible": [
+0.66,
+0.525,
+0.29
+],
+"a": [
+1.5389,
+1.3186,
+0.8178
+],
+"b": [
+1.363,
+1.0685,
+0.5773
+],
+"gris": 0.7,
+"contraste": 0.7,
+"relief": 0.7,
+"rug": 0.6,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.4,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "pierre fontaine",
+"photo": "calcaire",
+"cible": [
+0.4,
+0.355,
+0.275
+],
+"a": [
+0.5879,
+0.5477,
+0.4678
+],
+"b": [
+0.8373,
+0.7932,
+0.7017
+],
+"gris": 0.55,
+"contraste": 1.35,
+"relief": 1.4,
+"rug": 0.8,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.3,
+"crue": 0.0,
+"mousse": 0.7,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.22,
+"fil": 0.0,
+"maille": 4
+},
+{
+"nom": "fane",
+"photo": "lin",
+"cible": [
+0.1,
+0.1575,
+0.0425
+],
+"a": [
+0.2427,
+0.4707,
+0.1257
+],
+"b": [
+0.5662,
+0.8186,
+0.2305
+],
+"gris": 0.8,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.6,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.3,
+"fil": 0.7,
+"maille": 1.0
+},
+{
+"nom": "concretion",
+"photo": "platre",
+"cible": [
+0.47,
+0.415,
+0.3125
+],
+"a": [
+0.8011,
+0.7241,
+0.5686
+],
+"b": [
+1.0815,
+1.018,
+0.8529
+],
+"gris": 0.6,
+"contraste": 0.8,
+"relief": 0.9,
+"rug": 0.55,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.5,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.16,
+"fil": 0.3,
+"maille": 4
+},
+{
+"nom": "chou",
+"photo": "lin",
+"cible": [
+0.19,
+0.28,
+0.1175
+],
+"a": [
+0.4984,
+0.8319,
+0.3173
+],
+"b": [
+0.8545,
+1.1936,
+0.5599
+],
+"gris": 0.8,
+"contraste": 0.6,
+"relief": 0.8,
+"rug": 0.6,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.32,
+"fil": 0.6,
+"maille": 1.4
+},
+{
+"nom": "racine",
+"photo": "chaux",
+"cible": [
+0.39,
+0.21,
+0.0775
+],
+"a": [
+1.1346,
+0.541,
+0.1788
+],
+"b": [
+1.3238,
+0.7955,
+0.325
+],
+"gris": 0.8,
+"contraste": 0.8,
+"relief": 0.8,
+"rug": 0.8,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.3,
+"fil": -0.85,
+"maille": 2.6
+},
+{
+"nom": "pomme",
+"photo": "chaux",
+"cible": [
+0.345,
+0.1475,
+0.0475
+],
+"a": [
+1.3747,
+0.2304,
+0.1484
+],
+"b": [
+1.4996,
+1.0053,
+0.2544
+],
+"gris": 0.8,
+"contraste": 0.35,
+"relief": 0.25,
+"rug": 0.35,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.34,
+"fil": 0.7,
+"maille": 1.4
+},
+{
+"nom": "paille",
+"photo": "paille",
+"cible": [
+0.45,
+0.35,
+0.175
+],
+"a": [
+1.5591,
+1.4978,
+1.276
+],
+"b": [
+1.7818,
+1.7787,
+1.7013
+],
+"gris": 0.1,
+"contraste": 1.0,
+"relief": 0.5,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.15,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "chene suie",
+"photo": "bois_plein",
+"cible": [
+0.1,
+0.069,
+0.045
+],
+"a": [
+0.8602,
+0.6546,
+0.4546
+],
+"b": [
+1.4336,
+1.152,
+0.824
+],
+"gris": 0.45,
+"contraste": 0.85,
+"relief": 1.5,
+"rug": 1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.6,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 1,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "volige suie",
+"photo": "bois_plein",
+"cible": [
+0.1225,
+0.087,
+0.0575
+],
+"a": [
+1.0896,
+0.864,
+0.6109
+],
+"b": [
+1.7204,
+1.4138,
+1.023
+],
+"gris": 0.45,
+"contraste": 0.85,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 1,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "enduit suie",
+"photo": "platre",
+"cible": [
+0.395,
+0.345,
+0.2675
+],
+"a": [
+0.556,
+0.5303,
+0.486
+],
+"b": [
+0.6641,
+0.6501,
+0.6205
+],
+"gris": 0.2,
+"contraste": 1.1,
+"relief": 1.3,
+"rug": 1.05,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.8,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.95,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "mortier suie",
+"photo": "platre",
+"cible": [
+0.2,
+0.17,
+0.13
+],
+"a": [
+0.5138,
+0.4667,
+0.4012
+],
+"b": [
+0.5138,
+0.4667,
+0.4012
+],
+"gris": 0.3,
+"contraste": 0.5,
+"relief": 0.7,
+"rug": 1.1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.05,
+"crue": 0.7,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 1,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "moellon suie",
+"photo": "calcaire",
+"cible": [
+0.23,
+0.2,
+0.1575
+],
+"a": [
+0.297,
+0.278,
+0.256
+],
+"b": [
+0.4221,
+0.3959,
+0.3643
+],
+"gris": 0.45,
+"contraste": 1.6,
+"relief": 1.4,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.8,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.9,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "dalle suie",
+"photo": "calcaire",
+"cible": [
+0.21,
+0.19,
+0.16
+],
+"a": [
+0.2799,
+0.2729,
+0.2627
+],
+"b": [
+0.4116,
+0.3961,
+0.3839
+],
+"gris": 0.5,
+"contraste": 1.5,
+"relief": 1.1,
+"rug": 0.85,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.4,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.45,
+"vent": 0.0,
+"suie": 0.7,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "brique suie",
+"photo": "dark_rock_02",
+"cible": [
+0.22,
+0.1135,
+0.0765
+],
+"a": [
+2.3487,
+1.1435,
+0.7741
+],
+"b": [
+3.7302,
+2.022,
+1.3794
+],
+"gris": 0.9,
+"contraste": 0.75,
+"relief": 0.8,
+"rug": 1.05,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 1,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "toile suie",
+"photo": "lin",
+"cible": [
+0.21,
+0.18,
+0.135
+],
+"a": [
+0.5751,
+0.5302,
+0.4665
+],
+"b": [
+0.5751,
+0.5302,
+0.4665
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.4,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.6,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "sol forge",
+"photo": "burned_ground_01",
+"cible": [
+0.066,
+0.053,
+0.041
+],
+"a": [
+0.5133,
+0.5122,
+0.4928
+],
+"b": [
+0.5133,
+0.5122,
+0.4928
+],
+"gris": 0.3,
+"contraste": 1.0,
+"relief": 1.3,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.3,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "etabli",
+"photo": "bois_plein",
+"cible": [
+0.135,
+0.0925,
+0.056
+],
+"a": [
+1.1469,
+0.8771,
+0.5683
+],
+"b": [
+1.9497,
+1.5447,
+1.023
+],
+"gris": 0.45,
+"contraste": 0.85,
+"relief": 1.4,
+"rug": 0.8,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.4,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "encre",
+"photo": "lin",
+"cible": [
+0.0285,
+0.0215,
+0.0165
+],
+"a": [
+0.0632,
+0.0499,
+0.0398
+],
+"b": [
+0.1005,
+0.0763,
+0.0613
+],
+"gris": 0.8,
+"contraste": 1.0,
+"relief": 0.4,
+"rug": 1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "papier",
+"photo": "lin",
+"cible": [
+0.54,
+0.46,
+0.325
+],
+"a": [
+1.9212,
+1.6667,
+1.2293
+],
+"b": [
+2.2286,
+1.9841,
+1.526
+],
+"gris": 0.5,
+"contraste": 0.45,
+"relief": 0.35,
+"rug": 1.05,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.45,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "pain",
+"photo": "brown_mud_02",
+"cible": [
+0.395,
+0.22,
+0.0925
+],
+"a": [
+3.571,
+1.9824,
+0.8391
+],
+"b": [
+4.9777,
+3.1485,
+1.5491
+],
+"gris": 0.5,
+"contraste": 0.8,
+"relief": 0.8,
+"rug": 1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.6,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.26,
+"fil": 0,
+"maille": 3
+},
+{
+"nom": "epicea",
+"photo": "bois_plein",
+"cible": [
+0.39,
+0.245,
+0.115
+],
+"a": [
+2.5694,
+1.5978,
+0.7335
+],
+"b": [
+2.9976,
+1.961,
+0.9535
+],
+"gris": 0.7,
+"contraste": 0.35,
+"relief": 0.3,
+"rug": 0.55,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "verni",
+"photo": "bois_plein",
+"cible": [
+0.13,
+0.069,
+0.037
+],
+"a": [
+1.2043,
+0.7069,
+0.3978
+],
+"b": [
+1.7777,
+1.0996,
+0.6536
+],
+"gris": 0.45,
+"contraste": 0.85,
+"relief": 0.55,
+"rug": 0.5,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "sauge",
+"photo": "lin",
+"cible": [
+0.1225,
+0.1525,
+0.0825
+],
+"a": [
+0.3438,
+0.4707,
+0.2515
+],
+"b": [
+0.6471,
+0.7777,
+0.4401
+],
+"gris": 0.8,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.62,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.006,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "herbe seche",
+"photo": "lin",
+"cible": [
+0.21,
+0.1675,
+0.07
+],
+"a": [
+0.6067,
+0.5116,
+0.2096
+],
+"b": [
+1.092,
+0.8595,
+0.3772
+],
+"gris": 0.8,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.62,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.006,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "lavande",
+"photo": "lin",
+"cible": [
+0.17,
+0.125,
+0.26
+],
+"a": [
+0.4853,
+0.3479,
+0.8382
+],
+"b": [
+0.8898,
+0.6754,
+1.3412
+],
+"gris": 0.8,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.62,
+"metal": 0.0,
+"lisere": 1.2,
+"eau": 0.2,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.006,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "cuivre poli",
+"photo": "rusty_metal_04",
+"cible": [
+0.53,
+0.2825,
+0.18
+],
+"a": [
+3.288,
+1.6924,
+1.0485
+],
+"b": [
+4.2887,
+2.3766,
+1.5547
+],
+"gris": 0.92,
+"contraste": 0.4,
+"relief": 0.3,
+"rug": 0.42,
+"metal": 0.92,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 1,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "suie",
+"photo": "chaux",
+"cible": [
+0.02,
+0.018,
+0.017
+],
+"a": [
+0.0669,
+0.0605,
+0.0577
+],
+"b": [
+0.0669,
+0.0605,
+0.0577
+],
+"gris": 0.9,
+"contraste": 0.7,
+"relief": 1.2,
+"rug": 1.2,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.3,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "charbon",
+"photo": "dark_rock_02",
+"cible": [
+0.021,
+0.0198,
+0.0192
+],
+"a": [
+0.3219,
+0.3241,
+0.3411
+],
+"b": [
+0.8048,
+0.789,
+0.8008
+],
+"gris": 0.8,
+"contraste": 1.0,
+"relief": 1.1,
+"rug": 0.72,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.2,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "cendre",
+"photo": "burned_ground_01",
+"cible": [
+0.15,
+0.137,
+0.125
+],
+"a": [
+1.2492,
+1.2057,
+1.153
+],
+"b": [
+1.2492,
+1.2057,
+1.153
+],
+"gris": 0.8,
+"contraste": 0.9,
+"relief": 1.2,
+"rug": 1.1,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.7,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "battiture",
+"photo": "rusty_metal_04",
+"cible": [
+0.08,
+0.081,
+0.09
+],
+"a": [
+0.446,
+0.4837,
+0.5711
+],
+"b": [
+0.9812,
+1.0231,
+1.1422
+],
+"gris": 0.8,
+"contraste": 0.7,
+"relief": 0.4,
+"rug": 0.55,
+"metal": 0.8,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.1,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "acier",
+"photo": "rusty_metal_04",
+"cible": [
+0.295,
+0.285,
+0.2725
+],
+"a": [
+2.1649,
+2.1453,
+2.088
+],
+"b": [
+3.3885,
+3.413,
+3.3308
+],
+"gris": 0.85,
+"contraste": 0.75,
+"relief": 0.4,
+"rug": 0.52,
+"metal": 1,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.25,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "cuir",
+"photo": "cuir",
+"cible": [
+0.165,
+0.0835,
+0.041
+],
+"a": [
+0.8439,
+0.7001,
+0.5676
+],
+"b": [
+1.2983,
+1.1856,
+0.9839
+],
+"gris": 0.1,
+"contraste": 1.0,
+"relief": 1,
+"rug": 0.85,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.45,
+"vent": 0.0,
+"suie": 0.0,
+"face": 0,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "gres",
+"photo": "platre",
+"cible": [
+0.31,
+0.265,
+0.2
+],
+"a": [
+0.6145,
+0.5569,
+0.4652
+],
+"b": [
+0.6145,
+0.5569,
+0.4652
+],
+"gris": 0.5,
+"contraste": 0.8,
+"relief": 1.2,
+"rug": 1.0,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0.1,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.5,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "terre cuite",
+"photo": "platre",
+"cible": [
+0.245,
+0.1275,
+0.0775
+],
+"a": [
+0.3307,
+0.1613,
+0.0975
+],
+"b": [
+0.4795,
+0.2716,
+0.1774
+],
+"gris": 0.8,
+"contraste": 1.1,
+"relief": 1.2,
+"rug": 0.72,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0.35,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+},
+{
+"nom": "cire",
+"photo": "platre",
+"cible": [
+0.7,
+0.6,
+0.42
+],
+"a": [
+2.3506,
+2.0593,
+1.4945
+],
+"b": [
+2.3506,
+2.0593,
+1.4945
+],
+"gris": 0.7,
+"contraste": 0.3,
+"relief": 0.2,
+"rug": 0.5,
+"metal": 0.0,
+"lisere": 0.0,
+"eau": 0,
+"crue": 0.0,
+"mousse": 0.0,
+"macro": 0,
+"vent": 0.0,
+"suie": 0.0,
+"face": 2,
+"franc": 0.0,
+"grain": 0.0,
+"fil": 0.0,
+"maille": 1.0
+}
+]
+}

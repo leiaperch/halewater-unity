@@ -1,0 +1,52 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: perso garde 0
+  m_Shader: {fileID: 4800000, guid: 5a33b7ba12eaf234293175c70428cc79, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: 036ce1bbb518dec45b81def3ca2b30e3, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Etoffe:
+        m_Texture: {fileID: 2800000, guid: 6751c977dd4a6fc4fa8c2a329ce2682c, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Masque:
+        m_Texture: {fileID: 2800000, guid: fea45169e61ea2b4ab7e407fada9a2dd, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normale:
+        m_Texture: {fileID: 2800000, guid: 7fbc285d2b7e25c439078394370043db, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Grain: 0.45
+    - _Lisere: 0.5
+    - _Metal: 1
+    - _Relief: 1
+    - _Rugosite: 1
+    - _Uni: 0
+    m_Colors: []
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: suie
+  m_Shader: {fileID: 4800000, guid: c7aadb30d13870d47b8710bcc30b5861, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: c7d236c3e1d19524594683e4c12a2c69, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Masque:
+        m_Texture: {fileID: 2800000, guid: 1d0b52d33f9e01f4db99d56ebe9ca0da, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normale:
+        m_Texture: {fileID: 2800000, guid: 049b3b7a8c6b7674ea783335ff92078b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contraste: 0.7
+    - _Crue: 0
+    - _Eau: 0
+    - _Face: 0
+    - _Fil: 0
+    - _Franc: 0
+    - _Grain: 0
+    - _Gris: 0.9
+    - _Lisere: 0
+    - _Macro: 0.3
+    - _Maille: 1
+    - _Metal: 0
+    - _Mousse: 0
+    - _Relief: 1.2
+    - _Rugosite: 1.2
+    - _Suie: 0
+    - _Vent: 0
+    m_Colors:
+    - _Teinte: {r: 0.0669, g: 0.0605, b: 0.0577, a: 1}
+    - _Teinte2: {r: 0.0669, g: 0.0605, b: 0.0577, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

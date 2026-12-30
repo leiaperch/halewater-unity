@@ -1,0 +1,27 @@
+{
+ "places": [
+  {"id": "lit", "nom": "Le lit", "question": "Qu'est-ce que tu étends dessus ?"},
+  {"id": "table", "nom": "La table", "question": "Qu'est-ce que tu poses dans le coin ?"},
+  {"id": "mur", "nom": "Le mur", "question": "Il y a un clou libre. Qu'est-ce que tu y accroches ?"},
+  {"id": "etagere", "nom": "L'étagère", "question": "Il reste une place entre les livres et le petit cheval."},
+  {"id": "fenetre", "nom": "La fenêtre", "question": "Qu'est-ce que tu mets sur le rebord ?"}
+ ],
+ "objets": [
+  {"id": "couverture_mitee", "place": "lit", "nom": "La couverture mitée", "si": "lettre1", "don": "Sous le lit, il reste une couverture et un bougeoir d'étain."},
+  {"id": "bougeoir_etain", "place": "table", "nom": "Le bougeoir d'étain", "si": "lettre1", "don": "Sous le lit, il reste une couverture et un bougeoir d'étain."},
+  {"id": "broderie", "place": "mur", "nom": "La broderie de famille", "si": "berceuse", "don": "Au fond du coffre, tu trouves une broderie. Le fil suit l'air de la berceuse."},
+  {"id": "crochet_forge", "place": "mur", "nom": "Les crochets de Bran", "de": "bran", "coeurs": 3, "don": "Bran t'a donné trois crochets forgés, pour ton manteau."},
+  {"id": "romarin", "place": "fenetre", "nom": "Le romarin de Mira", "de": "mira", "coeurs": 3, "don": "Mira t'a donné un pot de romarin. Il lui faut de l'eau un jour sur deux."},
+  {"id": "ruban_sceau", "place": "etagere", "nom": "Le ruban de sceau", "de": "julian", "coeurs": 3, "don": "Julian t'a laissé un ruban de sceau. Il dit qu'il en a trop."},
+  {"id": "chansonnier", "place": "etagere", "nom": "Le cahier de Lysandre", "de": "lysandre", "coeurs": 3, "don": "Lysandre t'a prêté son cahier de chansons. Il ne l'a jamais fini."},
+  {"id": "lanterne", "place": "fenetre", "nom": "La lanterne de la chapelle", "de": "ilse", "coeurs": 3, "don": "Sœur Ilse t'a donné une lanterne de la chapelle."},
+  {"id": "courtepointe", "place": "lit", "nom": "La courtepointe d'Hester", "de": "hester", "coeurs": 3, "don": "Hester t'a donné une courtepointe. Elle l'a cousue pendant la crue."},
+  {"id": "coupe_pommes", "place": "table", "nom": "Les pommes d'Agnes", "de": "agnes", "coeurs": 2, "don": "Agnes t'a rempli une coupe de pommes."}
+ ],
+ "courrier": [
+  {"id": "pli_julian", "si": "lettre1,!julian/tot,!julian/debut", "titre": "Un pli du recensement", "corps": "Le bureau du recensement vous prie de passer, à votre convenance, confirmer votre adresse. Ce n'est qu'une formalité. Toute la rue y passe.\n\nJ. Ashby, officier du roi"},
+  {"id": "pli_bran", "si": "onguent,!mains", "titre": "Un mot de Bran", "corps": "Le Clou,\n\nj'ai frappé deux fois, puis j'ai eu peur d'enfoncer ta porte. Passe à la forge quand tu peux. J'ai du pain, et des choses à te dire qui ne s'écrivent pas.\n\nB."},
+  {"id": "pli_hester", "si": "ilse1,!hester1", "titre": "Un mot d'Hester Pell", "corps": "Tu n'étais pas là, alors j'ai tout raconté à ta porte. Elle n'a rien répondu, elle a plus de manières que toi. Viens aux thermes, j'ai des nouvelles et elles ne vont pas rester fraîches.\n\nH. P."},
+  {"id": "pli_lysandre", "si": "lysandre1", "titre": "Un mot de Lysandre", "corps": "Je suis venu avec mon luth voir si tu ouvrais aux musiciens. Ta porte m'a écouté poliment. C'est déjà mieux que la moitié de la taverne.\n\nL."}
+ ]
+}

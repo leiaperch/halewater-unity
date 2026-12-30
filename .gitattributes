@@ -1,0 +1,5 @@
+* text=auto
+*.sh text eol=lf
+*.vmsh binary
+*.vper binary
+*.bytes binary

@@ -1,0 +1,79 @@
+{
+  "maraichere": {
+    "Doucement, j'ai les bras chargés.": "maraichere_6aaa460f49.mp3",
+    "Eh, mes poireaux !": "maraichere_d893e310e9.mp3",
+    "Tu cherches quelque chose, ou tu me marches dessus ?": "maraichere_3a38ee76c3.mp3",
+    "Encore toi ? Fais le tour, la rue est large.": "maraichere_33c2cde997.mp3",
+    "La prochaine fois, je te colle un panier dans les bras.": "maraichere_1571af0810.mp3"
+  },
+  "passeur": {
+    "Pas si vite, on n'est pas sur l'eau.": "passeur_c142787a4e.mp3",
+    "Regarde devant toi, l'ami.": "passeur_2741c080b8.mp3",
+    "Tu me pousses, je te fais payer la traversée.": "passeur_68b9398630.mp3",
+    "Tu le fais exprès.": "passeur_86b060810a.mp3",
+    "Deux fois. Je compte, tu sais.": "passeur_b9d02859bc.mp3"
+  },
+  "lavandiere": {
+    "Attention, le linge !": "lavandiere_1637a188d6.mp3",
+    "J'ai les mains mouillées, recule.": "lavandiere_64c37882da.mp3",
+    "Tu peux pas regarder devant toi ?": "lavandiere_d283ac9972.mp3",
+    "Tu veux que je te lave avec ?": "lavandiere_e8c13cda5f.mp3",
+    "Va bousculer quelqu'un d'autre.": "lavandiere_82941ada6c.mp3"
+  },
+  "garde": {
+    "Recule.": "garde_b13979e495.mp3",
+    "On ne bouscule pas un garde de la couronne.": "garde_90cb977408.mp3",
+    "Tu as tes papiers sur toi ?": "garde_d30ea1ca11.mp3",
+    "Une fois de plus et tu dors au poste.": "garde_8793a2e601.mp3",
+    "Je t'ai à l'œil.": "garde_fab5b13d19.mp3"
+  },
+  "clerc": {
+    "Mes registres ! Attention, enfin.": "clerc_7d5c3e82ee.mp3",
+    "On se range à droite, en ville.": "clerc_17e9f5eeff.mp3",
+    "Vous êtes inscrit, vous ? Votre nom ?": "clerc_76eaaf1bbd.mp3",
+    "Je note. Je note tout.": "clerc_6a55c4822d.mp3",
+    "Votre nom, maintenant. Je ne demanderai pas trois fois.": "clerc_15efb54ea1.mp3"
+  },
+  "curiste": {
+    "Doucement, je suis en cure.": "curiste_5ca8897f87.mp3",
+    "Ma robe ! Vous savez ce qu'elle coûte ?": "curiste_c0789dbee1.mp3",
+    "On ne vous a pas appris à saluer ?": "curiste_93015feea5.mp3",
+    "Je finirai par m'en plaindre à la cour.": "curiste_f3a7611293.mp3",
+    "Vous n'avez donc personne d'autre à suivre ?": "curiste_ac3a2e5428.mp3"
+  },
+  "baigneuse": {
+    "Oh ! Pardon… Non, attendez, c'est vous qui m'avez poussée.": "baigneuse_730812ed07.mp3",
+    "Attention, j'ai des serviettes chaudes.": "baigneuse_2d847a6e37.mp3",
+    "Pardon, on m'attend aux thermes.": "baigneuse_a2d5f858e7.mp3",
+    "Vous me suivez ?": "baigneuse_8aba159f86.mp3",
+    "Laissez-moi passer, s'il vous plaît.": "baigneuse_7076fa060e.mp3"
+  },
+  "tavernier": {
+    "Ho, doucement. T'as déjà bu ?": "tavernier_9c4e508a61.mp3",
+    "Si tu veux une place, entre plutôt.": "tavernier_22911f22c2.mp3",
+    "Bouscule-moi encore et c'est toi qui paies la tournée.": "tavernier_af61224d62.mp3",
+    "Bon. Tu paies la tournée.": "tavernier_99d2d28087.mp3",
+    "T'as la tête ailleurs, ce soir.": "tavernier_99861e85d7.mp3"
+  },
+  "novice": {
+    "Paix, paix. Je m'écarte.": "novice_4cf75004a3.mp3",
+    "Pardon. Je ne vous avais pas vu.": "novice_2a882dd1bf.mp3",
+    "Que l'Aube vous garde.": "novice_ae43340544.mp3",
+    "Je prierai pour vos pieds.": "novice_9767c5903a.mp3",
+    "Vous cherchez quelqu'un ?": "novice_a8bac9305e.mp3"
+  },
+  "apprenti": {
+    "Eh ! Fais gaffe, j'ai les mains pleines de suie.": "apprenti_7284bddd1d.mp3",
+    "Ouh là. Ça va, t'as rien ?": "apprenti_8bd528aa79.mp3",
+    "T'es pressé d'aller voir Bran, toi.": "apprenti_5b5292d1f1.mp3",
+    "T'as fini de me rentrer dedans ?": "apprenti_227b1a67fc.mp3",
+    "Je le dirai à Bran, que tu bouscules ses gens.": "apprenti_8afb3757f2.mp3"
+  },
+  "crieur": {
+    "Oyez… Non, pas toi. Recule.": "crieur_3297b31f4c.mp3",
+    "Hé ! Tu veux que je l'annonce à tout le marché, que tu m'es rentré dedans ?": "crieur_9669037d26.mp3",
+    "Ho, mon gars, je t'avais pas entendu venir.": "crieur_e8cd970939.mp3",
+    "Encore ? Je vais finir par crier ton nom sur la place.": "crieur_56faa91839.mp3",
+    "Toi, tu cherches les ennuis.": "crieur_c8fbf9266f.mp3"
+  }
+}

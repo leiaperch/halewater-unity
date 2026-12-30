@@ -1,0 +1,3183 @@
+{
+"objectifs": [
+{
+"si": "!cle",
+"texte": "Demander la clé de ta maison à Bran, à la forge",
+"scene": "Forge",
+"cible": "bran"
+},
+{
+"si": "!lettre1,!entree",
+"texte": "Ouvrir ta maison, au bout de la ruelle",
+"scene": "Maison",
+"cible": ""
+},
+{
+"si": "!lettre1",
+"texte": "Regarder ce qu'on t'a laissé sur la table",
+"scene": "Maison",
+"cible": "lettre1"
+},
+{
+"si": "!julian1",
+"texte": "Passer au recensement, au fond de la place",
+"scene": "Recensement",
+"cible": "julian"
+},
+{
+"si": "!mira1",
+"texte": "Parler à Mira, à l'herboristerie",
+"scene": "Herboristerie",
+"cible": "mira"
+},
+{
+"si": "onguent,!mains",
+"texte": "Porter le pot de Mira à Bran",
+"scene": "Forge",
+"cible": "bran"
+},
+{
+"si": "!lysandre1",
+"texte": "Écouter Lysandre, à la taverne",
+"scene": "Taverne",
+"cible": "lysandre"
+},
+{
+"si": "!ilse1",
+"texte": "Voir Sœur Ilse, à la chapelle",
+"scene": "Chapelle",
+"cible": "ilse"
+},
+{
+"si": "!hester1",
+"texte": "Trouver Hester Pell, au bord du bassin des thermes",
+"scene": "Thermes",
+"cible": "hester"
+},
+{
+"si": "!berceuse",
+"texte": "Ouvrir le coffre, chez toi",
+"scene": "Maison",
+"cible": "berceuse"
+},
+{
+"si": "!voir_reine",
+"texte": "Reparler à Hester de la berceuse",
+"scene": "Thermes",
+"cible": "hester"
+},
+{
+"si": "!reine",
+"texte": "S'asseoir près de la dame en cure",
+"scene": "Thermes",
+"cible": "reine"
+},
+{
+"si": "",
+"texte": "Retrouver Julian avant que la liste parte",
+"scene": "Recensement",
+"cible": "julian"
+}
+],
+"poses": [
+{
+"si": "reine",
+"pose": "liste"
+}
+],
+"textes": [
+{
+"id": "lettre1",
+"titre": "La lettre sur la table",
+"corps": "Si tu lis ceci, c'est que tu es revenu dans la maison et que je n'ai pas su t'en empêcher.\n\nJe t'ai dit que nous étions partis pour mon travail. Ce n'est pas vrai. Nous sommes partis à cause d'une chose que tu as faite sans le vouloir, un soir, et que d'autres ont vue.\n\nJe ne veux pas l'écrire sur une feuille qui traîne. Le reste est chez Hester Pell. Elle a promis de ne rien te dire, alors ne lui en veux pas, et demande-lui la clé du coffre.\n\nMéfie-toi de ceux qui font des listes. Il y en avait déjà une, à l'époque."
+},
+{
+"id": "berceuse",
+"titre": "La lettre du coffre",
+"corps": "Ma mère me chantait une berceuse, et sa mère la lui chantait avant elle. L'air dessine un signe, si on le suit avec le doigt. Personne ne m'avait prévenu, et je ne t'ai pas prévenu non plus.\n\nTu avais six ans. Tu l'as tracée dans la buée de la fenêtre pendant que je faisais chauffer ton bain. L'eau a gelé d'un coup, et toi, tu as dormi trois jours.\n\nQuand tu t'es réveillé, tu ne savais plus le nom de ton chien.\n\nJ'ai compris que la chanson prenait quelque chose à celui qui s'en sert. J'ai fermé les volets la nuit même. J'aurais préféré que tu m'en veuilles plutôt que de te voir oublier autre chose.\n\nDors, la rivière est à la porte,\ndors, elle ne sait pas entrer.\nElle a pris tout ce qu'elle emporte,\net l'eau s'en va, et toi tu restes."
+},
+{
+"id": "entailles",
+"titre": "Des entailles dans le bois",
+"corps": "Cinq traits au couteau dans le montant de la porte, avec une date à côté de chacun. Le plus haut t'arrive à la ceinture.\n\nIl y a la place pour les suivants."
+},
+{
+"id": "jouet",
+"titre": "Un petit cheval de bois",
+"corps": "Une patte a été recollée. Dessous, quelqu'un a gravé un nom de chien.\n\nTu le lis deux fois. Il ne te dit rien."
+},
+{
+"id": "manteau",
+"titre": "Le manteau brodé",
+"corps": "Il est resté pendu là vingt ans. Une broderie grise court sous le col, à l'endroit où personne ne regarde.\n\nTrois boucles qui montent, deux qui descendent. Le fil s'arrête avant la fin du motif."
+},
+{
+"id": "affiche",
+"titre": "Avis du recensement",
+"corps": "Par ordre du roi, tout habitant de Halewater dira son nom, et ce qu'il sait des signes.\n\nCeux que l'eau a réveillés seront conduits à Merrowgate pour y être soignés aux frais de la couronne.\n\nQuelqu'un a ajouté au charbon : et ramenés par qui ?"
+},
+{
+"id": "registre",
+"titre": "Le registre des départs",
+"corps": "Quarante-deux noms, d'une écriture très droite. En face de chacun, une date de départ.\n\nLa colonne des retours a été tracée à la règle, avec soin. Elle est vide sur les quatre pages."
+}
+],
+"fins": [
+{
+"id": "fin_couronne",
+"titre": "Quarante-cinq noms",
+"corps": "Tu as signé sous les noms. Les gardes sont montés à la forge avant la nuit, et Bran les a suivis en gardant ses gants.\n\nMira a fermé sa boutique à clé, puis elle a posé la clé sur ton seuil.\n\nTa maison est tranquille. Plus personne ne frappe à la porte."
+},
+{
+"id": "fin_seul",
+"titre": "Un seul nom",
+"corps": "Tu as laissé la clé à Hester. Le cheval du messager marchait lentement, et personne ne t'a attaché.\n\nAu dernier virage, on entendait encore le marteau de la forge.\n\nJulian a écrit ta date de départ. En face, il a posé un petit point au crayon, pour se souvenir de l'endroit où il faudrait écrire l'autre."
+},
+{
+"id": "fin_personne",
+"titre": "Une page blanche",
+"corps": "Le messager est parti avec une feuille où il n'y avait qu'un mot.\n\nTu es rentré chez toi et tu as ouvert les volets, tous, même celui qui coince. De la rue, on voyait ta lampe.\n\nAu printemps, quelqu'un viendra. D'ici là, Tom aura dix ans, et la soupe est bonne à la chapelle."
+},
+{
+"id": "fin_feu",
+"titre": "Le poêle du recensement",
+"corps": "Julian a mis longtemps à se lever. Il a brûlé la liste, puis les copies, puis le registre des départs, page par page, en lisant chaque nom à voix haute.\n\nLe lendemain, il a accroché son uniforme à un clou et demandé à Gideon s'il cherchait quelqu'un pour tenir les comptes.\n\nAux thermes, la dame en cure fredonne la berceuse jusqu'au bout. Elle ne sait pas de qui elle la tient."
+}
+],
+"suites": [
+{
+"si": "mains,kit,!fin_couronne",
+"corps": "Ce soir-là, à la forge, Bran a retiré ses gants devant tout le monde. Kit a rangé la craie."
+},
+{
+"si": "mains,!kit,!fin_couronne",
+"corps": "Bran a gardé ses gants, et Kit trace toujours le même signe."
+},
+{
+"si": "onguent,!mains",
+"corps": "Le pot de Mira est resté dans ta poche."
+}
+],
+"bavardages": [
+{
+"a": "nell",
+"b": "linnet",
+"lignes": [
+"a|Tu as vu la vapeur, ce matin ?",
+"b|J'ai surtout vu le sol à laver.",
+"a|Ma mère disait que l'eau chauffe quand elle s'ennuie.",
+"b|Alors elle s'ennuie beaucoup, en ce moment."
+]
+},
+{
+"a": "agnes",
+"b": "oswin",
+"lignes": [
+"b|Tu me gardes deux poireaux ?",
+"a|Tu me dois déjà ceux de la semaine dernière.",
+"b|Je te passerai la rivière gratuitement.",
+"a|Je n'ai rien à faire de l'autre côté."
+]
+},
+{
+"a": "aveline",
+"b": "amos",
+"lignes": [
+"a|Pourriez-vous crier un peu moins fort ?",
+"b|C'est mon métier, madame.",
+"a|Criez au moins des choses agréables.",
+"b|On ne m'en donne pas."
+]
+}
+],
+"dialogues": [
+{
+"id": "bran",
+"qui": "Bran",
+"entrees": [
+{
+"si": "cle,berceuse,!mains,onguent",
+"va": "gants"
+},
+{
+"si": "cle,onguent,!mains",
+"va": "gants"
+},
+{
+"si": "mains",
+"va": "mains_apres"
+},
+{
+"si": "cle,liste",
+"va": "liste"
+},
+{
+"si": "cle",
+"va": "encore"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Doucement, ça brûle. Attends… c'est toi, de la maison du haut ! Tu m'arrivais à la ceinture et tu me volais mes clous.",
+"reponses": [
+{
+"texte": "Des clous ?",
+"va": "clous",
+"si": "",
+"pose": ""
+},
+{
+"texte": "On m'a dit que tu avais ma clé.",
+"va": "cle",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "clous",
+"texte": "Des poignées entières. Tu les plantais dans la porte pour compter les jours. Je t'appelais le Clou, et tu répondais, en plus.",
+"reponses": [
+{
+"texte": "Je ne m'en souviens pas.",
+"va": "oubli",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Ça me dit quelque chose.",
+"va": "oubli",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "oubli",
+"texte": "Six ans, on oublie. Et puis vous êtes partis du jour au lendemain, sans dire au revoir à personne. J'ai cru que j'avais fait quelque chose.",
+"reponses": [
+{
+"texte": "Tu sais pourquoi on est partis ?",
+"va": "pourquoi",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Je viens pour la clé.",
+"va": "cle",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "pourquoi",
+"texte": "Non. Le matin, les volets étaient fermés, et ils le sont restés vingt ans. Si quelqu'un sait, c'est Hester Pell, aux thermes. Moi, on ne m'a rien dit.",
+"reponses": [
+{
+"texte": "Et la clé ?",
+"va": "cle",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "cle",
+"texte": "Tiens. La crue avait mangé la serrure, je l'ai refaite. C'est la maison au bout de la ruelle, en face. Si la porte coince, pousse avec l'épaule.",
+"reponses": [
+{
+"texte": "Combien je te dois ?",
+"va": "prix",
+"si": "",
+"pose": "cle"
+},
+{
+"texte": "Merci, Bran.",
+"va": "adieu",
+"si": "",
+"pose": "cle"
+}
+]
+},
+{
+"id": "prix",
+"texte": "Rien du tout. Rends-moi mes clous, un jour.",
+"reponses": [
+{
+"texte": "Pourquoi tu portes des gants pour marteler ?",
+"va": "esquive",
+"si": "",
+"pose": "gants"
+},
+{
+"texte": "D'accord.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "adieu",
+"texte": "Va voir ta maison. Et repasse manger, tu as une tête à sauter des repas.",
+"reponses": [
+{
+"texte": "Pourquoi tu portes des gants pour marteler ?",
+"va": "esquive",
+"si": "",
+"pose": "gants"
+},
+{
+"texte": "À plus tard.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "esquive",
+"texte": "Des gants ? C'est la mode à Merrowgate, paraît-il. Allez, file, j'ai un fer qui refroidit.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "encore",
+"texte": "Alors, le Clou, elle tient debout, cette maison ?",
+"reponses": [
+{
+"texte": "Elle tient.",
+"va": "tient",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Tu fais toujours de la magie ici ?",
+"va": "magie",
+"si": "julian1",
+"pose": ""
+},
+{
+"texte": "Je repasserai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "tient",
+"texte": "Évidemment qu'elle tient. C'est ton grand-père qui a monté la charpente, et le mien qui a fait les clous.",
+"reponses": [
+{
+"texte": "Je repasserai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "magie",
+"texte": "Moins fort. Oui, j'en fais, et j'apprends aux autres. Le signe chauffe le fer mieux que le charbon. Tu veux que je m'en prive parce qu'un roi a peur ?",
+"reponses": [
+{
+"texte": "On dit qu'elle se paie.",
+"va": "paie",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Le recensement te cherche.",
+"va": "cherche",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "paie",
+"texte": "C'est la couronne qui le dit. Vingt ans que je me brûle au fer, et là, d'un coup, ce serait la faute du signe ?",
+"reponses": [
+{
+"texte": "Montre-moi tes mains.",
+"va": "refus",
+"si": "",
+"pose": "gants"
+},
+{
+"texte": "Je n'ai rien dit.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "refus",
+"texte": "Ce sont des brûlures de forge. J'en ai depuis vingt ans. Change de sujet.",
+"reponses": [
+{
+"texte": "D'accord.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "cherche",
+"texte": "Qu'il cherche. L'officier est passé trois fois, il repart chaque fois avec un pichet et pas un nom.",
+"reponses": [
+{
+"texte": "Sois prudent.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "gants",
+"texte": "C'est quoi, ce pot ? Je n'ai rien commandé à Mira.",
+"reponses": [
+{
+"texte": "Elle dit que c'est pour tes mains.",
+"va": "mains",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Elle s'inquiète pour toi.",
+"va": "mains",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "mains",
+"texte": "… Ferme la porte. Voilà, regarde. Ça a commencé par les ongles, à l'automne. Maintenant, c'est monté jusqu'aux poignets, et je ne sens plus la chaleur du fer.",
+"reponses": [
+{
+"texte": "Il faut que tu arrêtes.",
+"va": "arret",
+"si": "",
+"pose": "mains"
+},
+{
+"texte": "Kit est au courant ?",
+"va": "kit",
+"si": "",
+"pose": "mains"
+}
+],
+"humeur": "peine"
+},
+{
+"id": "kit",
+"texte": "Non. Je lui ai appris le même signe. Tu comprends pourquoi je crie que le prix n'existe pas ?",
+"reponses": [
+{
+"texte": "Dis-le-lui ce soir.",
+"va": "promis",
+"si": "",
+"pose": "kit"
+},
+{
+"texte": "C'est à toi de voir.",
+"va": "silence",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "arret",
+"texte": "Et je dis quoi aux autres ? Que le roi avait raison ? J'ai donné ce signe à onze personnes, le Clou.",
+"reponses": [
+{
+"texte": "Dis-leur la vérité ce soir.",
+"va": "promis",
+"si": "",
+"pose": "kit"
+},
+{
+"texte": "C'est à toi de voir.",
+"va": "silence",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "promis",
+"texte": "Bon. Ce soir. Je leur montrerai mes mains, ça ira plus vite que des phrases.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "silence",
+"texte": "Oui. C'est à moi. Pose le pot là, et n'en parle pas.",
+"reponses": [
+{
+"texte": "Je n'en parlerai pas.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "mains_apres",
+"texte": "Son onguent pue la vase, mais je dors mieux. Tu lui diras.",
+"reponses": [
+{
+"texte": "Je lui dirai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "liste",
+"texte": "Tu vas revoir l'officier, c'est ça ? Tu diras ce que tu veux. Je ne bougerai pas d'ici.",
+"reponses": [
+{
+"texte": "Je sais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+}
+]
+},
+{
+"id": "kit",
+"qui": "Kit Holloway",
+"entrees": [
+{
+"si": "kit",
+"va": "su"
+},
+{
+"si": "cle",
+"va": "clous"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Bran est à l'enclume. Ne lui parle pas pendant qu'il frappe, il rate et c'est moi qui recommence.",
+"reponses": [
+{
+"texte": "Entendu.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "clous",
+"texte": "C'est toi qui lui volais ses clous ? Il me fait ranger la caisse par taille depuis que tu as écrit que tu revenais.",
+"reponses": [
+{
+"texte": "Je suis désolé pour toi.",
+"va": "",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Il en manque encore ?",
+"va": "manque",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "manque",
+"texte": "Trois. Il les compte, si, si.",
+"reponses": [
+{
+"texte": "Je les chercherai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "su",
+"texte": "Il veut nous parler ce soir, à tous. Il a dit d'amener les autres. D'habitude, quand il a cette tête-là, c'est un enterrement.",
+"reponses": [
+{
+"texte": "Écoute-le bien.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+}
+]
+},
+{
+"id": "julian",
+"qui": "Julian Ashby",
+"entrees": [
+{
+"si": "liste",
+"va": "fin1"
+},
+{
+"si": "julian1",
+"va": "attend"
+},
+{
+"si": "lettre1",
+"va": "debut"
+},
+{
+"si": "",
+"va": "tot"
+}
+],
+"noeuds": [
+{
+"id": "tot",
+"texte": "Le bureau est ouvert à ceux qui habitent la ville. Vous venez d'arriver, je crois. Installez-vous d'abord, je vous attendrai.",
+"reponses": [
+{
+"texte": "Je reviendrai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "debut",
+"texte": "Vous avez repris la maison du haut. Je dois noter votre nom.",
+"reponses": [
+{
+"texte": "Et si je refuse ?",
+"va": "refus",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Allez-y, notez.",
+"va": "note",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "refus",
+"texte": "Alors je le noterai quand même, avec le mot « refus » à côté. Le mot attire plus de monde que le nom. C'est la procédure.",
+"reponses": [
+{
+"texte": "Notez mon nom.",
+"va": "note",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "note",
+"texte": "Voilà. Avez-vous déjà tracé un signe ? Vu quelqu'un en tracer un ? Une bougie qui s'allume seule, une eau qui chauffe, des mains qui noircissent ?",
+"reponses": [
+{
+"texte": "Non, jamais.",
+"va": "non",
+"si": "",
+"pose": "julian1,menti"
+},
+{
+"texte": "Une fois, enfant, à ce qu'on m'a écrit.",
+"va": "oui",
+"si": "",
+"pose": "julian1,avoue"
+}
+]
+},
+{
+"id": "non",
+"texte": "Bien. J'écris « non ». La liste part ce soir pour Merrowgate avec le messager, et tout le monde me répond non depuis trois semaines.",
+"reponses": [
+{
+"texte": "Que deviennent ceux qui disent oui ?",
+"va": "partent",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "oui",
+"texte": "… Vous auriez pu mentir, tout le monde le fait. Je n'écris rien pour l'instant. La liste part ce soir, vous avez jusque-là pour vous en souvenir autrement.",
+"reponses": [
+{
+"texte": "Que deviennent les gens de la liste ?",
+"va": "partent",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "partent",
+"texte": "On les invite à la capitale, pour les aider. Je recopie leurs noms, je mets la date de départ. Il y a une colonne pour la date de retour.",
+"reponses": [
+{
+"texte": "Et dans cette colonne ?",
+"va": "colonne",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "colonne",
+"texte": "Rien. Je n'ai encore rien écrit dedans.",
+"reponses": [
+{
+"texte": "Qui avez-vous sur votre liste ?",
+"va": "visites",
+"si": "",
+"pose": "doute"
+}
+],
+"humeur": "peine"
+},
+{
+"id": "visites",
+"texte": "Personne de sûr. On me parle de l'herboriste, de la chapelle, du musicien de la taverne. Ils se taisent devant l'uniforme. À vous, ils parleront. Repassez avant ce soir, je vous le demande comme un service.",
+"reponses": [
+{
+"texte": "Je verrai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "attend",
+"texte": "La liste part ce soir. Avez-vous parlé à l'herboriste, à la chapelle, à la taverne ?",
+"reponses": [
+{
+"texte": "Pas encore à tout le monde.",
+"va": "",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Vous avez l'air fatigué.",
+"va": "fatigue",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "fatigue",
+"texte": "Je dors mal. Je relis des noms. Ma famille a donné des noms, elle aussi, autrefois, et personne chez nous n'a voulu me dire lesquels.",
+"reponses": [
+{
+"texte": "Reposez-vous.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "fin1",
+"texte": "Le messager est en bas, son cheval est sellé. Il me faut une liste. Qui avez-vous vu ?",
+"reponses": [
+{
+"texte": "Le forgeron, l'herboriste, et ceux de la chapelle.",
+"va": "couronne",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Il n'y a que moi.",
+"va": "seul",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Personne.",
+"va": "personne",
+"si": "",
+"pose": ""
+},
+{
+"texte": "J'ai vu la reine. Demandez-moi plutôt ce que j'ai vu.",
+"va": "reine",
+"si": "reine",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "reine",
+"texte": "La reine est en cure. C'est ce qui est écrit.",
+"reponses": [
+{
+"texte": "Elle ne sait plus son nom. C'est ça, la colonne vide.",
+"va": "brule",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "brule",
+"texte": "Alors c'est pour elle. On les envoie là-bas, et on essaie sur eux… Et c'est moi qui ai mis les dates.",
+"reponses": [
+{
+"texte": "Il y a un poêle derrière vous.",
+"va": "feu",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Vous pouvez encore ne rien envoyer.",
+"va": "feu",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "feu",
+"texte": "Ce n'est pas la procédure.",
+"reponses": [
+{
+"texte": "Non.",
+"va": "",
+"si": "",
+"pose": "fin_feu"
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "couronne",
+"texte": "Vous en êtes certain ? Je dois l'écrire avec vos mots, et vous signerez dessous.",
+"reponses": [
+{
+"texte": "J'en suis certain.",
+"va": "",
+"si": "",
+"pose": "fin_couronne"
+},
+{
+"texte": "Attendez. Laissez-moi recommencer.",
+"va": "fin1",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "seul",
+"texte": "Un seul nom. Le vôtre. Ils se contenteront peut-être d'un seul nom, c'est vrai. Vous partiriez cette nuit.",
+"reponses": [
+{
+"texte": "Je partirai cette nuit.",
+"va": "",
+"si": "",
+"pose": "fin_seul"
+},
+{
+"texte": "Attendez. Laissez-moi recommencer.",
+"va": "fin1",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "personne",
+"texte": "Personne. J'écris « néant », et le messager emporte une page blanche. Quelqu'un reviendra au printemps, avec moins de patience que moi.",
+"reponses": [
+{
+"texte": "Alors on verra au printemps.",
+"va": "",
+"si": "",
+"pose": "fin_personne"
+},
+{
+"texte": "Attendez. Laissez-moi recommencer.",
+"va": "fin1",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+}
+]
+},
+{
+"id": "silas",
+"qui": "Silas Penrow",
+"entrees": [
+{
+"si": "julian1",
+"va": "apres"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Asseyez-vous, ne touchez à rien, l'encre n'est pas sèche. L'officier est au bureau, juste là.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "apres",
+"texte": "Quarante-deux départs depuis la crue. Je les recopie en trois exemplaires. J'ai demandé où ranger les retours, on m'a dit que le tiroir viendrait plus tard.",
+"reponses": [
+{
+"texte": "Et il est venu ?",
+"va": "non",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+},
+{
+"id": "non",
+"texte": "Non. J'y range mon pain et mon fromage.",
+"reponses": [
+{
+"texte": "Bonne soirée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "fatigue"
+}
+]
+},
+{
+"id": "mira",
+"qui": "Mira Varenne",
+"entrees": [
+{
+"si": "onguent,mains",
+"va": "soigne"
+},
+{
+"si": "onguent",
+"va": "porte"
+},
+{
+"si": "mira1",
+"va": "encore"
+},
+{
+"si": "julian1",
+"va": "debut"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Tu tousses. Bois ça. C'est amer, c'est normal.",
+"reponses": [
+{
+"texte": "Je ne tousse pas.",
+"va": "tousse",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "tousse",
+"texte": "Tu tousseras demain. Tu dors dans une maison fermée depuis vingt ans. Ouvre les fenêtres et reviens quand tu auras de la fièvre.",
+"reponses": [
+{
+"texte": "Entendu.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "debut",
+"texte": "C'est l'officier qui t'envoie. Tu as de l'encre sur la manche. Assieds-toi quand même, tu as les doigts gelés.",
+"reponses": [
+{
+"texte": "Il veut des noms avant ce soir.",
+"va": "noms",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Pourquoi mes doigts sont gelés ?",
+"va": "froid",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "froid",
+"texte": "Parce que tu as touché un signe, ou qu'un signe t'a touché. Ça commence toujours par le froid. Chez les Varenne, on apprenait ça avant de savoir lire, et on me demandait de sourire quand même.",
+"reponses": [
+{
+"texte": "Et ensuite ?",
+"va": "ensuite",
+"si": "",
+"pose": ""
+},
+{
+"texte": "L'officier veut des noms.",
+"va": "noms",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "ensuite",
+"texte": "Ensuite, on dort trop. Ensuite, ce sont les mains qui changent. Après, je ne sais pas, je n'ai jamais voulu regarder.",
+"reponses": [
+{
+"texte": "Tu soignes quelqu'un qui en est là ?",
+"va": "soigne_qui",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "noms",
+"texte": "Dis-lui que je vends de la sauge. C'est vrai, en plus.",
+"reponses": [
+{
+"texte": "Tu soignes des éveillés, non ?",
+"va": "soigne_qui",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Je lui dirai ça.",
+"va": "pot",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "soigne_qui",
+"texte": "Je soigne des mains. Je ne demande pas ce qu'elles ont fait. Et toi non plus, si tu veux que je continue à te servir à boire.",
+"reponses": [
+{
+"texte": "Je ne demanderai rien.",
+"va": "pot",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Il s'agit de Bran. Il cache ses mains.",
+"va": "bran",
+"si": "gants",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "bran",
+"texte": "… Il t'a dit ça ? Non, bien sûr que non. Il croit que je ne vois rien. Il m'achète de l'onguent « pour le cheval », et il n'a pas de cheval.",
+"reponses": [
+{
+"texte": "Donne-moi le pot, je le lui porterai.",
+"va": "donne",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "pot",
+"texte": "Tiens, puisque tu passes par la forge. Donne ce pot à Bran et dis-lui que c'est pour ses mains. S'il fait une blague, n'aie pas l'air de la trouver drôle.",
+"reponses": [
+{
+"texte": "Je le lui porterai.",
+"va": "",
+"si": "",
+"pose": "mira1,onguent"
+},
+{
+"texte": "Porte-le toi-même.",
+"va": "",
+"si": "",
+"pose": "mira1"
+}
+]
+},
+{
+"id": "donne",
+"texte": "Matin et soir, sous les gants. Et dis-lui qu'il arrête, avant que ça passe les coudes. Moi, il ne m'écoute pas.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": "mira1,onguent"
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "encore",
+"texte": "Si tu changes d'avis, le pot est toujours sur le comptoir.",
+"reponses": [
+{
+"texte": "Donne, je passe à la forge.",
+"va": "",
+"si": "",
+"pose": "onguent"
+},
+{
+"texte": "Pas maintenant.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "porte",
+"texte": "Le pot ne va pas marcher jusqu'à la forge tout seul.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "soigne",
+"texte": "Il t'a montré ? À toi, au bout d'une journée… Il a dû avoir très peur. Merci. Tiens, prends de la sauge, et ouvre tes fenêtres.",
+"reponses": [
+{
+"texte": "Merci, Mira.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+}
+]
+},
+{
+"id": "lysandre",
+"qui": "Lysandre",
+"entrees": [
+{
+"si": "lysandre1",
+"va": "encore"
+},
+{
+"si": "julian1",
+"va": "debut"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Une tête nouvelle. D'habitude, les gens quittent cette ville, ils n'y reviennent pas. Tu veux une chanson triste ou une chanson fausse ?",
+"reponses": [
+{
+"texte": "Une triste.",
+"va": "triste",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Aucune, merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "triste",
+"texte": "Reviens plus tard, alors. Avant le coucher du soleil, je ne chante que du faux.",
+"reponses": [
+{
+"texte": "D'accord.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "debut",
+"texte": "Tu cherches quelqu'un, et tu le cherches mal. On ne regarde pas les gens dans les yeux à la taverne, ils croient qu'on veut leur argent.",
+"reponses": [
+{
+"texte": "On m'a parlé d'un musicien qui en sait long.",
+"va": "sait",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Je cherche ceux qui tracent des signes.",
+"va": "direct",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "direct",
+"texte": "Pas si fort. Tu viens de faire taire trois tables. Assieds-toi, prends l'air de quelqu'un qui aime la musique.",
+"reponses": [
+{
+"texte": "Et toi, tu en traces ?",
+"va": "trace",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Que sais-tu ?",
+"va": "sait",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "trace",
+"texte": "Moi, je joue du luth, c'est déjà mal vu. Je préfère écouter. Les gens racontent tout à un homme qui accorde son instrument.",
+"reponses": [
+{
+"texte": "Et tu répètes à qui ?",
+"va": "repete",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "repete",
+"texte": "Bonne question. Tu es la première personne qui me la pose. Je te chante quelque chose, à la place ?",
+"reponses": [
+{
+"texte": "Réponds.",
+"va": "repond",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Va pour la chanson.",
+"va": "chanson",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "repond",
+"texte": "Je répète un peu à tout le monde, et jamais la même chose. Comme ça, chacun croit que je suis à lui. Ça me coûte cher en vin.",
+"reponses": [
+{
+"texte": "Que dit-on de la reine ?",
+"va": "sait",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "sait",
+"texte": "On dit que la reine prend les eaux. On dit aussi que son coiffeur est rentré à Merrowgate au bout de deux jours, parce qu'elle lui demandait chaque matin qui il était. Voilà ce que j'ai de mieux.",
+"reponses": [
+{
+"texte": "Tu l'as vue ?",
+"va": "vue",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "vue",
+"texte": "De loin, aux thermes. Elle fredonnait. J'ai une bonne oreille, je n'ai pas reconnu l'air, et ça ne m'arrive jamais.",
+"reponses": [
+{
+"texte": "Chante-le-moi.",
+"va": "chanson",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "chanson",
+"texte": "Ça monte de trois notes, ça redescend de deux, et ça s'arrête avant la fin. Comme une berceuse qu'on aurait oubliée au milieu.",
+"reponses": [
+{
+"texte": "… Je connais cet air.",
+"va": "connais",
+"si": "",
+"pose": "lysandre1"
+}
+]
+},
+{
+"id": "connais",
+"texte": "Alors toi, tu es plus intéressant que tu n'en as l'air. Va voir la vieille Hester Pell, au bord du bassin. Elle connaît toutes les berceuses de cette ville, et tous ceux qui les chantaient.",
+"reponses": [
+{
+"texte": "Merci, Lysandre.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "encore",
+"texte": "Si tu retrouves la fin de cette berceuse, viens me la chanter. J'offre le vin.",
+"reponses": [
+{
+"texte": "C'est promis.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "gideon",
+"qui": "Gideon Tabb",
+"entrees": [
+{
+"si": "lysandre1",
+"va": "apres"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Entre, ferme derrière toi, la vapeur me gondole les tables. Tu bois quelque chose ?",
+"reponses": [
+{
+"texte": "Une bière.",
+"va": "biere",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Plus tard.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "biere",
+"texte": "Tiens. La première est pour la maison du haut. Ton grand-père a laissé une ardoise, je te la montrerai un jour où tu seras de bonne humeur.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "apres",
+"texte": "Il t'a joué la berceuse ? Il la gratte tous les soirs depuis une semaine. Mes habitués deviennent nostalgiques, et les nostalgiques ne commandent rien.",
+"reponses": [
+{
+"texte": "Bon courage.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "ilse",
+"qui": "Sœur Ilse",
+"entrees": [
+{
+"si": "ilse1",
+"va": "encore"
+},
+{
+"si": "julian1",
+"va": "debut"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Tu as froid aux doigts ? Viens, on a du feu et de la soupe.",
+"reponses": [
+{
+"texte": "Merci, ma sœur.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "debut",
+"texte": "Tu as froid aux doigts. Approche-toi du brasero. Ici, on ne demande pas son nom à quelqu'un qui a faim.",
+"reponses": [
+{
+"texte": "L'officier dit que vous cachez des éveillés.",
+"va": "cache",
+"si": "",
+"pose": ""
+},
+{
+"texte": "D'où vient ce froid ?",
+"va": "froid",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "froid",
+"texte": "De l'eau, je crois. Elle a dormi très longtemps, et la crue l'a réveillée. Certains d'entre nous avec. Tu n'as rien fait de mal.",
+"reponses": [
+{
+"texte": "Mira dit que c'est le début d'autre chose.",
+"va": "mira",
+"si": "mira1",
+"pose": ""
+},
+{
+"texte": "Vous cachez des éveillés ?",
+"va": "cache",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "mira",
+"texte": "Mira voit des plaies, c'est son métier. Moi, je vois des gens qui se réveillent. Nous avons sans doute raison toutes les deux, et ça ne m'aide pas à dormir.",
+"reponses": [
+{
+"texte": "Vous cachez des éveillés ?",
+"va": "cache",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "cache",
+"texte": "Je garde des lits. Ceux qui y dorment ont peur, voilà ce que je sais d'eux. Celui du fond s'appelle Tom, il a neuf ans. Tu veux que je continue la liste ?",
+"reponses": [
+{
+"texte": "Non.",
+"va": "non",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Il faudra bien que quelqu'un réponde à l'officier.",
+"va": "repond",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "non",
+"texte": "Merci. Il y a une porte, sous les bains, que l'eau recouvrait. Je crois que nous finirons par comprendre ce qu'elle garde. En attendant, je fais de la soupe.",
+"reponses": [
+{
+"texte": "Une porte ?",
+"va": "porte",
+"si": "",
+"pose": "ilse1"
+},
+{
+"texte": "Je dois y aller.",
+"va": "",
+"si": "",
+"pose": "ilse1"
+}
+]
+},
+{
+"id": "repond",
+"texte": "Alors réponds-lui, et regarde bien les lits avant de sortir. Je ne te retiens pas. Prends du pain.",
+"reponses": [
+{
+"texte": "…",
+"va": "non",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "porte",
+"texte": "On la voit quand le bassin est bas. Ceux qui l'ont vue disent qu'elle est chaude. Hester la connaît depuis toujours, et elle fait semblant que c'est un mur.",
+"reponses": [
+{
+"texte": "J'irai voir Hester.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "encore",
+"texte": "Tom a mangé deux bols. Tu peux revenir quand tu veux, tu sais. Même sans raison.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+}
+]
+},
+{
+"id": "rowan",
+"qui": "Rowan",
+"entrees": [
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Pardon, je balaie. Les cendres se mettent partout, et Sœur Ilse dit qu'il faut les garder. Alors je les balaie et je les remets.",
+"reponses": [
+{
+"texte": "Il y a longtemps que tu es ici ?",
+"va": "longtemps",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bon courage.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "longtemps",
+"texte": "Depuis la crue. Notre maison était sur le quai. Ici, les murs sont chauds la nuit, je n'ai jamais demandé pourquoi.",
+"reponses": [
+{
+"texte": "Bonne soirée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+}
+]
+},
+{
+"id": "hester",
+"qui": "Hester Pell",
+"entrees": [
+{
+"si": "reine",
+"va": "apres"
+},
+{
+"si": "berceuse",
+"va": "berceuse"
+},
+{
+"si": "hester1",
+"va": "encore"
+},
+{
+"si": "lettre1,lysandre1",
+"va": "debut"
+},
+{
+"si": "lettre1",
+"va": "lettre"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Tiens, une paire de jambes que je ne connais pas. Ou plutôt si. Tu as ouvert ta maison ? Non ? Alors va d'abord ouvrir ta maison, on parlera après.",
+"reponses": [
+{
+"texte": "Vous me connaissez ?",
+"va": "connait",
+"si": "",
+"pose": ""
+},
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "connait",
+"texte": "Je connais tout le monde, je suis dans l'eau depuis soixante-dix ans. Le boulanger du quai s'est remarié, à propos. Avec sa belle-sœur !",
+"reponses": [
+{
+"texte": "Je reviendrai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "lettre",
+"texte": "Tu as trouvé la première. Bien. Ça te fait une drôle de figure, la même que ton parent quand il me les a données.",
+"reponses": [
+{
+"texte": "Il y en a d'autres ?",
+"va": "autres",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Pourquoi ne pas me les avoir envoyées ?",
+"va": "envoyer",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "debut",
+"texte": "Tu as trouvé la première, et le musicien t'a chanté l'air. Il a une jolie voix, ce garçon, il devrait moins boire.",
+"reponses": [
+{
+"texte": "D'où vient cette berceuse ?",
+"va": "air",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Il y a d'autres lettres ?",
+"va": "autres",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "air",
+"texte": "De chez toi. On la chantait dans ta maison, et nulle part ailleurs. Le reste, ce n'est pas à moi de le raconter.",
+"reponses": [
+{
+"texte": "Il y a d'autres lettres ?",
+"va": "autres",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "envoyer",
+"texte": "On m'a fait promettre de les garder tant que tu ne reviendrais pas. Je n'ai jamais su si c'était bien. Vingt ans, ça fait beaucoup de bains pour y penser.",
+"reponses": [
+{
+"texte": "Il y en a d'autres ?",
+"va": "autres",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "autres",
+"texte": "Il y a des choses que je raconte et d'autres que je garde. Tu trouveras le reste chez toi, dans le coffre au pied du mur. Tiens, voilà sa clé. Elle sent le savon, je la cache dans ma serviette.",
+"reponses": [
+{
+"texte": "Merci, Hester.",
+"va": "",
+"si": "",
+"pose": "hester1"
+},
+{
+"texte": "Qui est la dame, là-bas ?",
+"va": "dame",
+"si": "",
+"pose": "hester1"
+}
+]
+},
+{
+"id": "dame",
+"texte": "Elle est en cure. On ne lui parle pas, le vieux monsieur en robe n'aime pas ça. Va lire, d'abord.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "encore",
+"texte": "Le coffre, au pied du mur. Pas l'armoire, dans l'armoire il n'y a que des mites.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "berceuse",
+"texte": "Tu l'as lue. Tu avais six ans, et tu as recopié dans la buée ce que la chanson dessinait. L'eau a gelé dans la bassine, au mois de juin. Ils sont partis avant le matin.",
+"reponses": [
+{
+"texte": "C'était ma faute.",
+"va": "faute",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Qui d'autre la chantait ?",
+"va": "dame2",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "faute",
+"texte": "Tu avais six ans. On ne met pas une faute sur quelqu'un qui n'atteint pas la poignée de la porte.",
+"reponses": [
+{
+"texte": "La dame, là-bas, fredonne le même air.",
+"va": "dame2",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "dame2",
+"texte": "Oui. Elle l'a entendue ici, petite, un été. C'est tout ce qui lui reste, je crois. Va t'asseoir à côté d'elle, si tu veux. Moi, j'occupe le vieux monsieur, il adore qu'on lui parle de ses robes.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": "voir_reine"
+}
+]
+},
+{
+"id": "apres",
+"texte": "Alors tu sais. Ne fais pas cette tête. Va plutôt dire à ce pauvre officier ce qu'on fait des gens de sa liste.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+}
+]
+},
+{
+"id": "orvane",
+"qui": "Maître Orvane",
+"entrees": [
+{
+"si": "reine",
+"va": "apres"
+},
+{
+"si": "lettre1",
+"va": "debut"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Quel plaisir de voir un visage reposé. Les bains sont réservés cet après-midi, mais je ne vous chasse pas, je vous l'annonce.",
+"reponses": [
+{
+"texte": "Je ne reste pas.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "debut",
+"texte": "L'héritier de la maison du haut ! On m'a dit le plus grand bien de votre famille. On m'a dit aussi qu'elle était partie vite. J'espère que vous nous resterez plus longtemps.",
+"reponses": [
+{
+"texte": "Que faites-vous des gens de la liste ?",
+"va": "liste",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Qui est cette dame ?",
+"va": "dame",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "liste",
+"texte": "Nous les logeons, nous les soignons, nous apprenons d'eux. Certains se montrent très généreux. Vous avez de belles mains, à propos. Gardez-les longtemps ainsi.",
+"reponses": [
+{
+"texte": "C'est une menace ?",
+"va": "menace",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bonne soirée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "menace",
+"texte": "Un compliment. À mon âge, on ne les distingue plus très bien.",
+"reponses": [
+{
+"texte": "Bonne soirée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "dame",
+"texte": "Une curiste. Elle a besoin de calme, et moi de votre discrétion. Vous serez assez aimable pour m'accorder les deux.",
+"reponses": [
+{
+"texte": "Bien sûr.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "apres",
+"texte": "Vous lui avez parlé. Et elle vous a répondu, ce qu'elle n'a pas fait pour moi depuis l'automne… Il faudra revenir. Je vous le demande poliment, cette fois-ci.",
+"reponses": [
+{
+"texte": "Combien sont morts pour elle ?",
+"va": "morts",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Non.",
+"va": "non",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "morts",
+"texte": "Vous dites « morts ». Moi, je dis que je n'ai pas encore réussi. Le roi l'aime, voyez-vous. Que feriez-vous à ma place ?",
+"reponses": [
+{
+"texte": "Pas ça.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "non",
+"texte": "Quel dommage. La liste part ce soir, je crois. Je la lirai avec beaucoup d'attention.",
+"reponses": [
+{
+"texte": "Adieu.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+}
+]
+},
+{
+"id": "reine",
+"qui": "La dame en cure",
+"entrees": [
+{
+"si": "reine",
+"va": "apres"
+},
+{
+"si": "voir_reine",
+"va": "debut"
+},
+{
+"si": "",
+"va": "avant"
+}
+],
+"noeuds": [
+{
+"id": "avant",
+"texte": "Bonjour. Est-ce que vous êtes la personne qui apporte les serviettes ?",
+"reponses": [
+{
+"texte": "Non, madame.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "debut",
+"texte": "Bonjour. Vous êtes déjà venu ? On me dit que les gens sont déjà venus. Je dis oui, pour ne pas leur faire de peine.",
+"reponses": [
+{
+"texte": "Vous fredonniez un air.",
+"va": "air",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "air",
+"texte": "Ah oui ? Il est là quand je me réveille. Il monte, il redescend, et après, il n'y a plus rien. C'est agaçant, comme un mot qu'on a sur la langue.",
+"reponses": [
+{
+"texte": "Je connais la fin.",
+"va": "chante",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "chante",
+"texte": "Oh. Alors c'était ça. « Et l'eau s'en va, et toi tu restes. » … J'étais petite. Il y avait une fenêtre, et quelqu'un me tenait la main. Comment est-ce que je m'appelle ?",
+"reponses": [
+{
+"texte": "Je ne sais pas si j'ai le droit de vous le dire.",
+"va": "nom",
+"si": "",
+"pose": "reine"
+},
+{
+"texte": "Vous êtes la reine.",
+"va": "nom",
+"si": "",
+"pose": "reine"
+}
+],
+"humeur": "surprise"
+},
+{
+"id": "nom",
+"texte": "Ah. Ce n'est pas grave. Ne me le dites pas, je le perdrais encore. Dites à ceux qu'on m'amène que je suis désolée. Ils sont gentils, et après, ils ne reviennent plus.",
+"reponses": [
+{
+"texte": "Je le leur dirai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "peine"
+},
+{
+"id": "apres",
+"texte": "Bonjour. Est-ce que vous êtes déjà venu ?",
+"reponses": [
+{
+"texte": "Oui.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "linnet",
+"qui": "Linnet Shaw",
+"entrees": [
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Serviettes chaudes à droite, sabots à gauche. Et ne parlez pas à la dame du fond, elle vous demanderait votre nom toute la soirée.",
+"reponses": [
+{
+"texte": "Elle est là depuis longtemps ?",
+"va": "temps",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "temps",
+"texte": "Depuis la crue. Je la coiffe le matin. Elle me remercie comme si c'était la première fois, et pour elle, c'est la première fois.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "agnes",
+"qui": "Agnes Thorley",
+"entrees": [
+{
+"si": "liste",
+"va": "tard"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "J'ai vendu mes dernières pommes avant neuf heures. Les gens font des réserves, et pas un ne sait me dire pour quoi.",
+"reponses": [
+{
+"texte": "Il reste des poireaux ?",
+"va": "poireaux",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bonne journée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "poireaux",
+"texte": "Il reste toujours des poireaux. Prends-en un, tu as la mine de la maison du haut. Tu tiens ça de ta grand-mère.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "joie"
+},
+{
+"id": "tard",
+"texte": "Le messager a fait seller son cheval. Tu as l'air de courir après quelque chose, toi. Le recensement, c'est au bout de la place.",
+"reponses": [
+{
+"texte": "J'y vais.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "oswin",
+"qui": "Oswin Marl",
+"entrees": [
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "La rivière a monté d'une main en une heure, et puis elle est redescendue d'un coup. Trente ans que je passe les gens, je n'avais jamais vu ça.",
+"reponses": [
+{
+"texte": "Vous passez encore des gens ?",
+"va": "passe",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bonne journée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "passe",
+"texte": "Trois, cette nuit. Ils ont payé d'avance et n'ont rien demandé. J'aurais préféré qu'ils marchandent.",
+"reponses": [
+{
+"texte": "Bonne journée.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+}
+]
+},
+{
+"id": "nell",
+"qui": "Nell Carrow",
+"entrees": [
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Attention à la bassine. L'eau des thermes sort plus chaude depuis la crue, je n'ai plus besoin de bois. Je devrais me réjouir, et je n'y arrive pas.",
+"reponses": [
+{
+"texte": "Pourquoi ?",
+"va": "pourquoi",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bon courage.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+},
+{
+"id": "pourquoi",
+"texte": "Parce que rien ne chauffe tout seul. Quelqu'un paie le bois, c'est forcé. Je me demande qui.",
+"reponses": [
+{
+"texte": "Moi aussi.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+}
+]
+},
+{
+"id": "hugh",
+"qui": "Hugh Dallow",
+"entrees": [
+{
+"si": "julian1",
+"va": "apres"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Vous êtes d'ici ? Alors passez au recensement, sur la place. C'est obligatoire et c'est vite fait.",
+"reponses": [
+{
+"texte": "J'irai.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "apres",
+"texte": "On m'a dit de compter les fenêtres allumées devant la forge. Il y en a deux. Il y en a toujours eu deux. J'écris deux.",
+"reponses": [
+{
+"texte": "Bonne ronde.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "aveline",
+"qui": "Dame Aveline Rothwell",
+"entrees": [
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Je suis venue prendre les eaux, et l'on me tient à la porte parce qu'une autre dame les prend. Une autre dame ! Personne ne veut me dire laquelle.",
+"reponses": [
+{
+"texte": "C'est peut-être quelqu'un d'important.",
+"va": "important",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bonne soirée, madame.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "colere"
+},
+{
+"id": "important",
+"texte": "Plus important que moi, il n'y a que la famille royale. Ne riez pas.",
+"reponses": [
+{
+"texte": "Je ne ris pas.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+}
+]
+},
+{
+"id": "amos",
+"qui": "Amos Fairley",
+"entrees": [
+{
+"si": "liste",
+"va": "tard"
+},
+{
+"si": "",
+"va": "debut"
+}
+],
+"noeuds": [
+{
+"id": "debut",
+"texte": "Par ordre du roi, chacun viendra dire son nom et ce qu'il sait des signes ! … Pardon. Je crie toute la journée, je n'arrive plus à parler normalement.",
+"reponses": [
+{
+"texte": "Où est la forge ?",
+"va": "forge",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Où est la place ?",
+"va": "place",
+"si": "",
+"pose": ""
+},
+{
+"texte": "Bon courage.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "forge",
+"texte": "La grande porte ouverte, avec la fumée au-dessus. Suivez le bruit, il ne s'arrête jamais.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "place",
+"texte": "Au bout de la rue, du côté du soleil. Le recensement est tout au fond, le marché est devant.",
+"reponses": [
+{
+"texte": "Merci.",
+"va": "",
+"si": "",
+"pose": ""
+}
+]
+},
+{
+"id": "tard",
+"texte": "La liste part ce soir ! Dernier appel ! … Vous croyez qu'ils reviennent, vous, ceux qui partent ?",
+"reponses": [
+{
+"texte": "Demandez à l'officier.",
+"va": "",
+"si": "",
+"pose": ""
+}
+],
+"humeur": "inquiet"
+}
+]
+}
+],
+"relations": [
+{
+"id": "bran",
+"metier": "Forgeron",
+"lieu": "À la forge, du matin au soir.",
+"aime": "Les clous comptés juste, et nourrir les gens qui passent.",
+"aides": "mains,kit",
+"brouilles": "",
+"notes": [
+{
+"si": "bran/clous",
+"corps": "Il t'appelait le Clou, parce que tu lui volais les siens."
+},
+{
+"si": "cle",
+"corps": "Il a refait la serrure de ta maison après la crue, et il n'a rien voulu en échange."
+},
+{
+"si": "gants",
+"corps": "Il garde ses gants pour marteler. Quand on lui demande pourquoi, il change de sujet."
+},
+{
+"si": "mains",
+"corps": "Ses mains sont noires jusqu'aux poignets. Il ne sent plus la chaleur du fer."
+},
+{
+"si": "kit",
+"corps": "Il a promis de montrer ses mains ce soir à ceux qu'il a formés."
+}
+]
+},
+{
+"id": "kit",
+"metier": "Apprenti de la forge",
+"lieu": "À la forge, ou dans la rue quand Bran l'envoie dehors.",
+"aime": "Les journées où il n'a pas à recommencer.",
+"aides": "kit",
+"brouilles": "",
+"notes": [
+{
+"si": "kit/debut",
+"corps": "C'est lui qui recommence quand Bran rate un coup."
+},
+{
+"si": "kit/clous",
+"corps": "Il range la caisse de clous par taille depuis l'annonce de ton retour."
+},
+{
+"si": "kit/manque",
+"corps": "Il manque toujours trois clous à la caisse."
+},
+{
+"si": "bran/kit",
+"corps": "Bran lui a appris le signe qui noircit les mains."
+},
+{
+"si": "kit/su",
+"corps": "Bran lui a demandé d'amener tout le monde ce soir."
+}
+]
+},
+{
+"id": "mira",
+"metier": "Herboriste",
+"lieu": "À l'herboristerie, derrière le comptoir.",
+"aime": "Les fenêtres ouvertes et les gens qui suivent ses conseils.",
+"aides": "onguent,mains",
+"brouilles": "",
+"notes": [
+{
+"si": "mira/tousse",
+"corps": "Elle te trouve mauvaise mine et te conseille d'ouvrir tes fenêtres."
+},
+{
+"si": "mira/froid",
+"corps": "Chez les Varenne, on apprenait les signes avant de savoir lire."
+},
+{
+"si": "mira/soigne_qui",
+"corps": "Elle soigne des mains, sans demander ce qu'elles ont fait."
+},
+{
+"si": "mira/bran",
+"corps": "Bran lui achète de l'onguent « pour le cheval ». Il n'a pas de cheval."
+},
+{
+"si": "mira/soigne",
+"corps": "Elle sait maintenant que Bran t'a montré ses mains."
+}
+]
+},
+{
+"id": "julian",
+"metier": "Officier du recensement",
+"lieu": "À son bureau, au fond de la place.",
+"aime": "Les réponses franches. Il en reçoit peu.",
+"aides": "avoue,doute",
+"brouilles": "menti",
+"notes": [
+{
+"si": "julian/note",
+"corps": "Il demande à chacun s'il a déjà tracé un signe."
+},
+{
+"si": "menti",
+"corps": "Tu lui as répondu non, et tu sais que c'est faux."
+},
+{
+"si": "avoue",
+"corps": "Tu lui as dit la vérité sur ton enfance. Il n'a rien écrit."
+},
+{
+"si": "julian/colonne",
+"corps": "La colonne des retours est vide."
+},
+{
+"si": "julian/fatigue",
+"corps": "Il dort mal. Sa famille aussi a donné des noms, et on ne lui a pas dit lesquels."
+}
+]
+},
+{
+"id": "silas",
+"metier": "Clerc du recensement",
+"lieu": "Au recensement, ou dans la rue avec ses registres.",
+"aime": "Le pain et le fromage, rangés au bon endroit.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "silas/debut",
+"corps": "Il surveille son encre comme du lait sur le feu."
+},
+{
+"si": "silas/apres",
+"corps": "Il a recopié quarante-deux départs depuis la crue, en trois exemplaires."
+},
+{
+"si": "silas/non",
+"corps": "Il range son repas dans le tiroir prévu pour les retours."
+}
+]
+},
+{
+"id": "lysandre",
+"metier": "Luthiste",
+"lieu": "À la taverne, près de l'estrade.",
+"aime": "Le vin, et les airs qu'il ne reconnaît pas.",
+"aides": "lysandre1",
+"brouilles": "",
+"notes": [
+{
+"si": "lysandre/triste",
+"corps": "Il ne chante que du faux avant le coucher du soleil."
+},
+{
+"si": "lysandre/repond",
+"corps": "Il répète un peu à tout le monde, et jamais la même chose."
+},
+{
+"si": "lysandre/vue",
+"corps": "Il a entendu la dame des thermes fredonner un air inconnu."
+},
+{
+"si": "lysandre1",
+"corps": "Il t'a joué cet air, et tu l'as reconnu."
+},
+{
+"si": "lysandre/encore",
+"corps": "Il offre le vin à qui lui chantera la fin."
+}
+]
+},
+{
+"id": "gideon",
+"metier": "Tavernier",
+"lieu": "À la taverne, au comptoir.",
+"aime": "Les clients qui commandent.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "gideon/debut",
+"corps": "La vapeur des thermes gondole ses tables."
+},
+{
+"si": "gideon/biere",
+"corps": "Ton grand-père a laissé une ardoise chez lui."
+},
+{
+"si": "gideon/apres",
+"corps": "La berceuse de Lysandre rend ses habitués nostalgiques, et ils ne boivent plus."
+}
+]
+},
+{
+"id": "ilse",
+"metier": "Sœur de la chapelle",
+"lieu": "À la chapelle, près du brasero.",
+"aime": "Qu'on revienne sans raison particulière.",
+"aides": "ilse1",
+"brouilles": "",
+"notes": [
+{
+"si": "ilse/avant",
+"corps": "Elle donne de la soupe à ceux qui ont froid, sans demander leur nom."
+},
+{
+"si": "ilse/froid",
+"corps": "Elle pense que l'eau a dormi longtemps et que la crue l'a réveillée."
+},
+{
+"si": "ilse/cache",
+"corps": "Elle garde des lits. Dans celui du fond, Tom a neuf ans."
+},
+{
+"si": "ilse/porte",
+"corps": "Elle t'a parlé d'une porte sous les bains, qu'on voit quand le bassin est bas."
+}
+]
+},
+{
+"id": "rowan",
+"metier": "Novice",
+"lieu": "À la chapelle, avec un balai, ou dehors.",
+"aime": "Les murs de la chapelle, chauds la nuit.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "rowan/debut",
+"corps": "Rowan balaie les cendres, puis les remet en place."
+},
+{
+"si": "rowan/longtemps",
+"corps": "Sa maison était sur le quai. La crue l'a emportée."
+}
+]
+},
+{
+"id": "hester",
+"metier": "Doyenne des bains",
+"lieu": "Aux thermes, au bord du bassin.",
+"aime": "Les nouvelles des autres, surtout les mariages.",
+"aides": "hester1,voir_reine",
+"brouilles": "",
+"notes": [
+{
+"si": "hester/connait",
+"corps": "Elle est dans l'eau depuis soixante-dix ans et connaît tout le monde."
+},
+{
+"si": "hester/envoyer",
+"corps": "Elle a gardé tes lettres vingt ans, parce qu'elle l'avait promis."
+},
+{
+"si": "hester1",
+"corps": "Elle t'a donné la clé du coffre, qui sent le savon."
+},
+{
+"si": "hester/faute",
+"corps": "Elle dit qu'à six ans on n'est coupable de rien."
+},
+{
+"si": "voir_reine",
+"corps": "Elle occupe Maître Orvane pour que tu parles à la dame."
+}
+]
+},
+{
+"id": "orvane",
+"metier": "Médecin de la capitale",
+"lieu": "Aux thermes, jamais loin de la dame.",
+"aime": "La discrétion des autres.",
+"aides": "",
+"brouilles": "reine",
+"notes": [
+{
+"si": "orvane/debut",
+"corps": "Il sait que ta famille est partie vite."
+},
+{
+"si": "orvane/liste",
+"corps": "Il loge et soigne les gens de la liste. Il a regardé tes mains."
+},
+{
+"si": "orvane/dame",
+"corps": "Il ne veut pas qu'on parle à la dame."
+},
+{
+"si": "orvane/morts",
+"corps": "Il dit qu'il n'a pas encore réussi."
+}
+]
+},
+{
+"id": "reine",
+"metier": "En cure depuis la crue",
+"lieu": "Aux thermes, au bout du bassin.",
+"aime": "Un air dont elle a perdu la fin.",
+"aides": "reine",
+"brouilles": "",
+"notes": [
+{
+"si": "reine/avant",
+"corps": "Elle t'a pris pour la personne qui apporte les serviettes."
+},
+{
+"si": "reine/air",
+"corps": "Elle fredonne au réveil un air qui s'arrête avant la fin."
+},
+{
+"si": "reine",
+"corps": "C'est la reine. Elle ne sait plus son nom, et elle t'a demandé de ne pas le lui dire."
+}
+]
+},
+{
+"id": "linnet",
+"metier": "Baigneuse des thermes",
+"lieu": "Sur le parvis des thermes.",
+"aime": "Les sabots rangés à gauche.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "linnet/debut",
+"corps": "Elle tient les serviettes et les sabots."
+},
+{
+"si": "linnet/temps",
+"corps": "Elle coiffe la dame chaque matin, qui la remercie toujours comme la première fois."
+}
+]
+},
+{
+"id": "agnes",
+"metier": "Maraîchère",
+"lieu": "Au marché, près de ses paniers.",
+"aime": "Vendre ses pommes avant neuf heures.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "agnes/debut",
+"corps": "Ses clients font des réserves sans savoir pour quoi."
+},
+{
+"si": "agnes/poireaux",
+"corps": "Elle trouve que tu ressembles à ta grand-mère."
+},
+{
+"si": "agnes/tard",
+"corps": "Elle a vu seller le cheval du messager."
+}
+]
+},
+{
+"id": "oswin",
+"metier": "Passeur",
+"lieu": "Dans la rue, au marché, le soir à la taverne.",
+"aime": "Les clients qui marchandent.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "oswin/debut",
+"corps": "Il passe la rivière depuis trente ans et ne l'avait jamais vue descendre si vite."
+},
+{
+"si": "oswin/passe",
+"corps": "Trois personnes ont traversé cette nuit, sans rien demander."
+}
+]
+},
+{
+"id": "nell",
+"metier": "Lavandière",
+"lieu": "À sa bassine, près du marché ou du parvis.",
+"aime": "Savoir d'où vient la chaleur de son eau.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "nell/debut",
+"corps": "L'eau sort plus chaude depuis la crue. Elle n'a plus besoin de bois."
+},
+{
+"si": "nell/pourquoi",
+"corps": "Elle se demande qui paie pour cette chaleur."
+}
+]
+},
+{
+"id": "hugh",
+"metier": "Garde",
+"lieu": "En ronde entre la place, la forge et le parvis.",
+"aime": "Les rondes où il ne se passe rien.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "hugh/debut",
+"corps": "Il envoie les nouveaux venus au recensement."
+},
+{
+"si": "hugh/apres",
+"corps": "Il compte les fenêtres allumées devant la forge. Il y en a deux."
+}
+]
+},
+{
+"id": "aveline",
+"metier": "Curiste",
+"lieu": "Dans la rue, en attendant que les thermes rouvrent.",
+"aime": "Passer la première.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "aveline/debut",
+"corps": "On lui ferme les thermes à cause d'une autre dame."
+},
+{
+"si": "aveline/important",
+"corps": "Selon elle, seule la famille royale passe avant."
+}
+]
+},
+{
+"id": "amos",
+"metier": "Crieur",
+"lieu": "Dans la grand-rue, sur le passage.",
+"aime": "Se taire, quand il y arrive.",
+"aides": "",
+"brouilles": "",
+"notes": [
+{
+"si": "amos/debut",
+"corps": "Il crie tellement qu'il n'arrive plus à parler normalement."
+},
+{
+"si": "amos/tard",
+"corps": "Il t'a demandé si ceux qui partent reviennent."
+}
+]
+}
+],
+"chargements": [
+{
+"scene": "Rue",
+"titre": "Halewater",
+"phrases": [
+"Depuis la crue, l'eau des thermes sort plus chaude, et la rue ne gèle plus.",
+"Le messager repart ce soir pour Merrowgate, avec la liste.",
+"À Halewater, on ferme ses volets quand l'officier passe."
+]
+},
+{
+"scene": "Forge",
+"titre": "La forge",
+"phrases": [
+"Bran compte ses clous tous les soirs. Il en manque trois.",
+"On entend l'enclume depuis la place, du matin au soir."
+]
+},
+{
+"scene": "Maison",
+"titre": "Ta maison",
+"phrases": [
+"La maison du haut est restée fermée vingt ans.",
+"La charpente est de ton grand-père, les clous sont de celui de Bran."
+]
+},
+{
+"scene": "Recensement",
+"titre": "Le recensement",
+"phrases": [
+"Quarante-deux départs depuis la crue, recopiés en trois exemplaires.",
+"Le tiroir des retours a une étiquette et rien dedans."
+]
+},
+{
+"scene": "Herboristerie",
+"titre": "L'herboristerie",
+"phrases": [
+"Le pot d'onguent sent la vase. Il paraît qu'on s'y fait.",
+"Mira laisse les fenêtres ouvertes, même quand il pleut."
+]
+},
+{
+"scene": "Taverne",
+"titre": "La taverne",
+"phrases": [
+"La vapeur gondole les tables, et les verres glissent vers le fond.",
+"Lysandre joue le même air tous les soirs depuis une semaine."
+]
+},
+{
+"scene": "Chapelle",
+"titre": "La chapelle",
+"phrases": [
+"On garde les cendres du brasero. Personne ne se rappelle pourquoi.",
+"Il reste toujours une place près du feu."
+]
+},
+{
+"scene": "Thermes",
+"titre": "Les thermes",
+"phrases": [
+"Les sabots se laissent à gauche en entrant.",
+"Quand le bassin est bas, on voit le haut d'une porte."
+]
+}
+],
+"places": [
+{
+"id": "lit",
+"nom": "Le lit",
+"question": "Qu'est-ce que tu étends dessus ?"
+},
+{
+"id": "table",
+"nom": "La table",
+"question": "Qu'est-ce que tu poses dans le coin ?"
+},
+{
+"id": "mur",
+"nom": "Le mur",
+"question": "Il y a un clou libre. Qu'est-ce que tu y accroches ?"
+},
+{
+"id": "etagere",
+"nom": "L'étagère",
+"question": "Il reste une place entre les livres et le petit cheval."
+},
+{
+"id": "fenetre",
+"nom": "La fenêtre",
+"question": "Qu'est-ce que tu mets sur le rebord ?"
+}
+],
+"objets": [
+{
+"id": "couverture_mitee",
+"place": "lit",
+"nom": "La couverture mitée",
+"si": "lettre1",
+"don": "Sous le lit, il reste une couverture et un bougeoir d'étain."
+},
+{
+"id": "bougeoir_etain",
+"place": "table",
+"nom": "Le bougeoir d'étain",
+"si": "lettre1",
+"don": "Sous le lit, il reste une couverture et un bougeoir d'étain."
+},
+{
+"id": "broderie",
+"place": "mur",
+"nom": "La broderie de famille",
+"si": "berceuse",
+"don": "Au fond du coffre, tu trouves une broderie. Le fil suit l'air de la berceuse."
+},
+{
+"id": "crochet_forge",
+"place": "mur",
+"nom": "Les crochets de Bran",
+"de": "bran",
+"coeurs": 3,
+"don": "Bran t'a donné trois crochets forgés, pour ton manteau."
+},
+{
+"id": "romarin",
+"place": "fenetre",
+"nom": "Le romarin de Mira",
+"de": "mira",
+"coeurs": 3,
+"don": "Mira t'a donné un pot de romarin. Il lui faut de l'eau un jour sur deux."
+},
+{
+"id": "ruban_sceau",
+"place": "etagere",
+"nom": "Le ruban de sceau",
+"de": "julian",
+"coeurs": 3,
+"don": "Julian t'a laissé un ruban de sceau. Il dit qu'il en a trop."
+},
+{
+"id": "chansonnier",
+"place": "etagere",
+"nom": "Le cahier de Lysandre",
+"de": "lysandre",
+"coeurs": 3,
+"don": "Lysandre t'a prêté son cahier de chansons. Il ne l'a jamais fini."
+},
+{
+"id": "lanterne",
+"place": "fenetre",
+"nom": "La lanterne de la chapelle",
+"de": "ilse",
+"coeurs": 3,
+"don": "Sœur Ilse t'a donné une lanterne de la chapelle."
+},
+{
+"id": "courtepointe",
+"place": "lit",
+"nom": "La courtepointe d'Hester",
+"de": "hester",
+"coeurs": 3,
+"don": "Hester t'a donné une courtepointe. Elle l'a cousue pendant la crue."
+},
+{
+"id": "coupe_pommes",
+"place": "table",
+"nom": "Les pommes d'Agnes",
+"de": "agnes",
+"coeurs": 2,
+"don": "Agnes t'a rempli une coupe de pommes."
+}
+],
+"courrier": [
+{
+"id": "pli_julian",
+"si": "lettre1,!julian/tot,!julian/debut",
+"titre": "Un pli du recensement",
+"corps": "Le bureau du recensement vous prie de passer, à votre convenance, confirmer votre adresse. Ce n'est qu'une formalité. Toute la rue y passe.\n\nJ. Ashby, officier du roi"
+},
+{
+"id": "pli_bran",
+"si": "onguent,!mains",
+"titre": "Un mot de Bran",
+"corps": "Le Clou,\n\nj'ai frappé deux fois, puis j'ai eu peur d'enfoncer ta porte. Passe à la forge quand tu peux. J'ai du pain, et des choses à te dire qui ne s'écrivent pas.\n\nB."
+},
+{
+"id": "pli_hester",
+"si": "ilse1,!hester1",
+"titre": "Un mot d'Hester Pell",
+"corps": "Tu n'étais pas là, alors j'ai tout raconté à ta porte. Elle n'a rien répondu, elle a plus de manières que toi. Viens aux thermes, j'ai des nouvelles et elles ne vont pas rester fraîches.\n\nH. P."
+},
+{
+"id": "pli_lysandre",
+"si": "lysandre1",
+"titre": "Un mot de Lysandre",
+"corps": "Je suis venu avec mon luth voir si tu ouvrais aux musiciens. Ta porte m'a écouté poliment. C'est déjà mieux que la moitié de la taverne.\n\nL."
+}
+]
+}

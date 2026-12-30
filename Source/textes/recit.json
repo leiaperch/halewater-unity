@@ -1,0 +1,43 @@
+{
+ "objectifs": [
+  {"si": "!cle", "texte": "Demander la clé de ta maison à Bran, à la forge", "scene": "Forge", "cible": "bran"},
+  {"si": "!lettre1,!entree", "texte": "Ouvrir ta maison, au bout de la ruelle", "scene": "Maison", "cible": ""},
+  {"si": "!lettre1", "texte": "Regarder ce qu'on t'a laissé sur la table", "scene": "Maison", "cible": "lettre1"},
+  {"si": "!julian1", "texte": "Passer au recensement, au fond de la place", "scene": "Recensement", "cible": "julian"},
+  {"si": "!mira1", "texte": "Parler à Mira, à l'herboristerie", "scene": "Herboristerie", "cible": "mira"},
+  {"si": "onguent,!mains", "texte": "Porter le pot de Mira à Bran", "scene": "Forge", "cible": "bran"},
+  {"si": "!lysandre1", "texte": "Écouter Lysandre, à la taverne", "scene": "Taverne", "cible": "lysandre"},
+  {"si": "!ilse1", "texte": "Voir Sœur Ilse, à la chapelle", "scene": "Chapelle", "cible": "ilse"},
+  {"si": "!hester1", "texte": "Trouver Hester Pell, au bord du bassin des thermes", "scene": "Thermes", "cible": "hester"},
+  {"si": "!berceuse", "texte": "Ouvrir le coffre, chez toi", "scene": "Maison", "cible": "berceuse"},
+  {"si": "!voir_reine", "texte": "Reparler à Hester de la berceuse", "scene": "Thermes", "cible": "hester"},
+  {"si": "!reine", "texte": "S'asseoir près de la dame en cure", "scene": "Thermes", "cible": "reine"},
+  {"si": "", "texte": "Retrouver Julian avant que la liste parte", "scene": "Recensement", "cible": "julian"}
+ ],
+ "poses": [{"si": "reine", "pose": "liste"}],
+ "textes": [
+  {"id": "lettre1", "titre": "La lettre sur la table", "corps": "Si tu lis ceci, c'est que tu es revenu dans la maison et que je n'ai pas su t'en empêcher.\n\nJe t'ai dit que nous étions partis pour mon travail. Ce n'est pas vrai. Nous sommes partis à cause d'une chose que tu as faite sans le vouloir, un soir, et que d'autres ont vue.\n\nJe ne veux pas l'écrire sur une feuille qui traîne. Le reste est chez Hester Pell. Elle a promis de ne rien te dire, alors ne lui en veux pas, et demande-lui la clé du coffre.\n\nMéfie-toi de ceux qui font des listes. Il y en avait déjà une, à l'époque."},
+  {"id": "berceuse", "titre": "La lettre du coffre", "corps": "Ma mère me chantait une berceuse, et sa mère la lui chantait avant elle. L'air dessine un signe, si on le suit avec le doigt. Personne ne m'avait prévenu, et je ne t'ai pas prévenu non plus.\n\nTu avais six ans. Tu l'as tracée dans la buée de la fenêtre pendant que je faisais chauffer ton bain. L'eau a gelé d'un coup, et toi, tu as dormi trois jours.\n\nQuand tu t'es réveillé, tu ne savais plus le nom de ton chien.\n\nJ'ai compris que la chanson prenait quelque chose à celui qui s'en sert. J'ai fermé les volets la nuit même. J'aurais préféré que tu m'en veuilles plutôt que de te voir oublier autre chose.\n\nDors, la rivière est à la porte,\ndors, elle ne sait pas entrer.\nElle a pris tout ce qu'elle emporte,\net l'eau s'en va, et toi tu restes."},
+  {"id": "entailles", "titre": "Des entailles dans le bois", "corps": "Cinq traits au couteau dans le montant de la porte, avec une date à côté de chacun. Le plus haut t'arrive à la ceinture.\n\nIl y a la place pour les suivants."},
+  {"id": "jouet", "titre": "Un petit cheval de bois", "corps": "Une patte a été recollée. Dessous, quelqu'un a gravé un nom de chien.\n\nTu le lis deux fois. Il ne te dit rien."},
+  {"id": "manteau", "titre": "Le manteau brodé", "corps": "Il est resté pendu là vingt ans. Une broderie grise court sous le col, à l'endroit où personne ne regarde.\n\nTrois boucles qui montent, deux qui descendent. Le fil s'arrête avant la fin du motif."},
+  {"id": "affiche", "titre": "Avis du recensement", "corps": "Par ordre du roi, tout habitant de Halewater dira son nom, et ce qu'il sait des signes.\n\nCeux que l'eau a réveillés seront conduits à Merrowgate pour y être soignés aux frais de la couronne.\n\nQuelqu'un a ajouté au charbon : et ramenés par qui ?"},
+  {"id": "registre", "titre": "Le registre des départs", "corps": "Quarante-deux noms, d'une écriture très droite. En face de chacun, une date de départ.\n\nLa colonne des retours a été tracée à la règle, avec soin. Elle est vide sur les quatre pages."}
+ ],
+ "fins": [
+  {"id": "fin_couronne", "titre": "Quarante-cinq noms", "corps": "Tu as signé sous les noms. Les gardes sont montés à la forge avant la nuit, et Bran les a suivis en gardant ses gants.\n\nMira a fermé sa boutique à clé, puis elle a posé la clé sur ton seuil.\n\nTa maison est tranquille. Plus personne ne frappe à la porte."},
+  {"id": "fin_seul", "titre": "Un seul nom", "corps": "Tu as laissé la clé à Hester. Le cheval du messager marchait lentement, et personne ne t'a attaché.\n\nAu dernier virage, on entendait encore le marteau de la forge.\n\nJulian a écrit ta date de départ. En face, il a posé un petit point au crayon, pour se souvenir de l'endroit où il faudrait écrire l'autre."},
+  {"id": "fin_personne", "titre": "Une page blanche", "corps": "Le messager est parti avec une feuille où il n'y avait qu'un mot.\n\nTu es rentré chez toi et tu as ouvert les volets, tous, même celui qui coince. De la rue, on voyait ta lampe.\n\nAu printemps, quelqu'un viendra. D'ici là, Tom aura dix ans, et la soupe est bonne à la chapelle."},
+  {"id": "fin_feu", "titre": "Le poêle du recensement", "corps": "Julian a mis longtemps à se lever. Il a brûlé la liste, puis les copies, puis le registre des départs, page par page, en lisant chaque nom à voix haute.\n\nLe lendemain, il a accroché son uniforme à un clou et demandé à Gideon s'il cherchait quelqu'un pour tenir les comptes.\n\nAux thermes, la dame en cure fredonne la berceuse jusqu'au bout. Elle ne sait pas de qui elle la tient."}
+ ],
+ "suites": [
+  {"si": "mains,kit,!fin_couronne", "corps": "Ce soir-là, à la forge, Bran a retiré ses gants devant tout le monde. Kit a rangé la craie."},
+  {"si": "mains,!kit,!fin_couronne", "corps": "Bran a gardé ses gants, et Kit trace toujours le même signe."},
+  {"si": "onguent,!mains", "corps": "Le pot de Mira est resté dans ta poche."}
+ ],
+ "bavardages": [
+  {"a": "nell", "b": "linnet", "lignes": ["a|Tu as vu la vapeur, ce matin ?", "b|J'ai surtout vu le sol à laver.", "a|Ma mère disait que l'eau chauffe quand elle s'ennuie.", "b|Alors elle s'ennuie beaucoup, en ce moment."]},
+  {"a": "agnes", "b": "oswin", "lignes": ["b|Tu me gardes deux poireaux ?", "a|Tu me dois déjà ceux de la semaine dernière.", "b|Je te passerai la rivière gratuitement.", "a|Je n'ai rien à faire de l'autre côté."]},
+  {"a": "aveline", "b": "amos", "lignes": ["a|Pourriez-vous crier un peu moins fort ?", "b|C'est mon métier, madame.", "a|Criez au moins des choses agréables.", "b|On ne m'en donne pas."]}
+ ]
+}

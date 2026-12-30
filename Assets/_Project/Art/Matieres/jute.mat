@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: jute
+  m_Shader: {fileID: 4800000, guid: c7aadb30d13870d47b8710bcc30b5861, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 2800000, guid: db204219e02aed0409dfa4973ed8f01d, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Masque:
+        m_Texture: {fileID: 2800000, guid: fe905cd6a58d9784e9f6d69f173ab6c6, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Normale:
+        m_Texture: {fileID: 2800000, guid: 8c3cda4a3dce17741961526d8a79aa4e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Contraste: 1
+    - _Crue: 0
+    - _Eau: 0.1
+    - _Face: 2
+    - _Fil: 0
+    - _Franc: 0
+    - _Grain: 0
+    - _Gris: 0
+    - _Lisere: 0
+    - _Macro: 0.3
+    - _Maille: 1
+    - _Metal: 0
+    - _Mousse: 0
+    - _Relief: 1.2
+    - _Rugosite: 1
+    - _Suie: 0
+    - _Vent: 0
+    m_Colors:
+    - _Teinte: {r: 1.1142, g: 1.124, b: 1.115, a: 1}
+    - _Teinte2: {r: 1.1142, g: 1.124, b: 1.115, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
